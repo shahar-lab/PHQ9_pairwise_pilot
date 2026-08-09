@@ -1,4 +1,16 @@
 {
+  "extraKnownMarketplaces": {
+    "shaharlab": {
+      "source": {
+        "source": "directory",
+        "path": "d:\\OneDrive - Tel-Aviv University\\github\\shaharlab_ai_plugins"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "shaharlab-behavioral-data-analysis@shaharlab": true,
+    "shaharlab-jspsych@shaharlab": true
+  },
   "permissions": {
     "allow": [
       "Edit(/.claude/skills/shaharlab_project_folder_scaffolding/**)",
