@@ -1,9 +1,10 @@
-participant_id,prolific_pid,age,sex,ethnicity_simplified,country_of_residence,student_status,employment_status,time_taken,time_taken_min
-75y1tqf2,5e7b804f9379140478c688da,30,Male,White,United Kingdom,No,Full-Time,1104,18.4
-7v1pxg3v,66e48a2f722b573550b3796f,53,Female,White,United Kingdom,No,Full-Time,1480,24.7
-lqeojjlx,69e6501efccf9d6a51789a02,36,Male,Asian,United Kingdom,No,Full-Time,846,14.1
-p3j7wasb,6a19f0ccaba0516a8a535750,33,Female,White,United Kingdom,No,Part-Time,881,14.7
-pc4u2ske,6a1ec9f0bcdd976510c2af44,30,Female,White,United Kingdom,No,Unemployed (and job seeking),840,14
-s2tddlj3,69f1386d8f8e9af4ec5759a7,30,Female,White,United Kingdom,No,Part-Time,1057,17.6
-sdf2mq45,69ac4a8252f08f66b05aa859,57,Male,Black,United States,No,Full-Time,1365,22.8
-ty6pnexp,6658e56b488052210af6f6dc,51,Male,White,United Kingdom,No,Full-Time,1048,17.5
+participant,age,sex,ethnicity_simplified,country_of_residence,student_status,employment_status,time_taken,time_taken_min
+5dcdb60be64aaa07c14065cc,39,Female,White,United States,No,Full-Time,1462,24.4
+60aad516e34718d318bfb44d,32,Female,Black,South Africa,DATA_EXPIRED,Full-Time,1334,22.2
+652bfffd086dd362bc297eb8,30,Male,Black,Canada,No,Full-Time,1350,22.5
+6772e0f1846cebdd54673b53,66,Male,White,United States,DATA_EXPIRED,DATA_EXPIRED,992,16.5
+69ea53a90c6cacb935a68043,36,Male,Black,United Kingdom,No,Full-Time,1027,17.1
+69eb8809303534b03afa450d,23,Female,Black,South Africa,No,Full-Time,1054,17.6
+69f349141b7a57cdd52b671c,27,Female,White,Poland,No,Full-Time,1268,21.1
+6a21c448d4b895e3a5af1a17,18,Female,White,United States,Yes,Unemployed (and job seeking),1085,18.1
+6a247019a173b1ab86bbb1ee,20,Female,Mixed,United Kingdom,Yes,Part-Time,996,16.6

@@ -1,0 +1,11 @@
+participant,age,sex,ethnicity_simplified,country_of_residence,student_status,employment_status,time_taken
+5dcdb60be64aaa07c14065cc,39,Female,White,United States,No,Full-Time,1462
+60aad516e34718d318bfb44d,32,Female,Black,South Africa,DATA_EXPIRED,Full-Time,1334
+652bfffd086dd362bc297eb8,30,Male,Black,Canada,No,Full-Time,1350
+6772e0f1846cebdd54673b53,66,Male,White,United States,DATA_EXPIRED,DATA_EXPIRED,992
+69ea53a90c6cacb935a68043,36,Male,Black,United Kingdom,No,Full-Time,1027
+69eb8809303534b03afa450d,23,Female,Black,South Africa,No,Full-Time,1054
+69f349141b7a57cdd52b671c,27,Female,White,Poland,No,Full-Time,1268
+6a1afb7d6d53e3f1398e3006,20,Male,White,United Kingdom,Yes,Part-Time,2070
+6a21c448d4b895e3a5af1a17,18,Female,White,United States,Yes,Unemployed (and job seeking),1085
+6a247019a173b1ab86bbb1ee,20,Female,Mixed,United Kingdom,Yes,Part-Time,996

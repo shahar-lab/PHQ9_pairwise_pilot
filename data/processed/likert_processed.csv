@@ -1,129 +1,263 @@
-participant_id,trial,item,likert_response,likert_response_lable,rt,window_status,item_phq_number,item_phq_text
-75y1tqf2,1,9,0,Not at all,4344,ok,6a,Feeling bad about yourself
-75y1tqf2,2,8,0,Not at all,6085,ok,5b,Overeating
-75y1tqf2,3,5,0,Not at all,4010,ok,3b,Sleeping too much
-75y1tqf2,4,7,0,Not at all,3913,ok,5a,Poor appetite
-75y1tqf2,5,4,0,Not at all,6270,ok,3a,Trouble falling or staying asleep
-75y1tqf2,6,12,0,Not at all,7790,ok,6d,Feeling that you have let your family down
-75y1tqf2,7,1,0,Not at all,4732,ok,1,Little interest or pleasure in doing things
-75y1tqf2,8,13,0,Not at all,4370,ok,7,Trouble concentrating
-75y1tqf2,9,6,0,Not at all,4358,ok,4,Feeling tired or having little energy
-75y1tqf2,10,10,0,Not at all,5955,ok,6b,Feeling that you are a failure
-75y1tqf2,11,14,0,Not at all,4447,ok,8a,Moving or speaking slowly
-75y1tqf2,12,3,0,Not at all,4355,ok,2b,Feeling hopeless
-75y1tqf2,13,2,0,Not at all,4951,ok,2a,Feeling down or depressed
-75y1tqf2,14,11,0,Not at all,4736,ok,6c,Feeling that you have let yourself down
-75y1tqf2,15,15,0,Not at all,3761,ok,8b,Fidgety or restless
-75y1tqf2,16,16,0,Not at all,4253,ok,attn_check,I participated in the Olympic Games of 1974.
-7v1pxg3v,1,9,1,Several days,4753,ok,6a,Feeling bad about yourself
-7v1pxg3v,2,1,1,Several days,3954,ok,1,Little interest or pleasure in doing things
-7v1pxg3v,3,5,0,Not at all,7016,ok,3b,Sleeping too much
-7v1pxg3v,4,3,1,Several days,5415,ok,2b,Feeling hopeless
-7v1pxg3v,5,10,1,Several days,3625,ok,6b,Feeling that you are a failure
-7v1pxg3v,6,12,1,Several days,3540,ok,6d,Feeling that you have let your family down
-7v1pxg3v,7,13,1,Several days,3559,ok,7,Trouble concentrating
-7v1pxg3v,8,8,1,Several days,3543,ok,5b,Overeating
-7v1pxg3v,9,4,3,Nearly every day,5352,ok,3a,Trouble falling or staying asleep
-7v1pxg3v,10,11,1,Several days,3989,ok,6c,Feeling that you have let yourself down
-7v1pxg3v,11,15,0,Not at all,4702,ok,8b,Fidgety or restless
-7v1pxg3v,12,14,0,Not at all,4108,ok,8a,Moving or speaking slowly
-7v1pxg3v,13,6,2,More than half the days,3942,ok,4,Feeling tired or having little energy
-7v1pxg3v,14,2,1,Several days,3951,ok,2a,Feeling down or depressed
-7v1pxg3v,15,7,0,Not at all,3949,ok,5a,Poor appetite
-7v1pxg3v,16,16,0,Not at all,4581,ok,attn_check,I participated in the Olympic Games of 1974.
-lqeojjlx,1,1,1,Several days,5081,ok,1,Little interest or pleasure in doing things
-lqeojjlx,2,9,0,Not at all,4002,ok,6a,Feeling bad about yourself
-lqeojjlx,3,15,0,Not at all,7324,ok,8b,Fidgety or restless
-lqeojjlx,4,14,1,Several days,4104,ok,8a,Moving or speaking slowly
-lqeojjlx,5,12,0,Not at all,4104,ok,6d,Feeling that you have let your family down
-lqeojjlx,6,13,0,Not at all,4318,ok,7,Trouble concentrating
-lqeojjlx,7,4,0,Not at all,3664,ok,3a,Trouble falling or staying asleep
-lqeojjlx,8,2,0,Not at all,3579,ok,2a,Feeling down or depressed
-lqeojjlx,9,3,0,Not at all,4451,ok,2b,Feeling hopeless
-lqeojjlx,10,11,1,Several days,3865,ok,6c,Feeling that you have let yourself down
-lqeojjlx,11,8,1,Several days,3650,ok,5b,Overeating
-lqeojjlx,12,10,0,Not at all,3585,ok,6b,Feeling that you are a failure
-lqeojjlx,13,6,0,Not at all,3488,ok,4,Feeling tired or having little energy
-lqeojjlx,14,7,0,Not at all,4047,ok,5a,Poor appetite
-lqeojjlx,15,5,0,Not at all,3620,ok,3b,Sleeping too much
-lqeojjlx,16,16,0,Not at all,5148,ok,attn_check,I participated in the Olympic Games of 1974.
-p3j7wasb,1,1,0,Not at all,6110,ok,1,Little interest or pleasure in doing things
-p3j7wasb,2,15,1,Several days,3973,ok,8b,Fidgety or restless
-p3j7wasb,3,8,2,More than half the days,4361,ok,5b,Overeating
-p3j7wasb,4,4,0,Not at all,3726,ok,3a,Trouble falling or staying asleep
-p3j7wasb,5,5,0,Not at all,3656,ok,3b,Sleeping too much
-p3j7wasb,6,2,0,Not at all,3622,ok,2a,Feeling down or depressed
-p3j7wasb,7,10,0,Not at all,3602,ok,6b,Feeling that you are a failure
-p3j7wasb,8,6,2,More than half the days,4087,ok,4,Feeling tired or having little energy
-p3j7wasb,9,12,0,Not at all,3627,ok,6d,Feeling that you have let your family down
-p3j7wasb,10,11,0,Not at all,3911,ok,6c,Feeling that you have let yourself down
-p3j7wasb,11,13,1,Several days,3751,ok,7,Trouble concentrating
-p3j7wasb,12,9,0,Not at all,3642,ok,6a,Feeling bad about yourself
-p3j7wasb,13,7,0,Not at all,3764,ok,5a,Poor appetite
-p3j7wasb,14,3,0,Not at all,3619,ok,2b,Feeling hopeless
-p3j7wasb,15,14,0,Not at all,3913,ok,8a,Moving or speaking slowly
-p3j7wasb,16,16,0,Not at all,3843,ok,attn_check,I participated in the Olympic Games of 1974.
-pc4u2ske,1,7,0,Not at all,12132,ok,5a,Poor appetite
-pc4u2ske,2,8,1,Several days,4087,ok,5b,Overeating
-pc4u2ske,3,5,1,Several days,4926,ok,3b,Sleeping too much
-pc4u2ske,4,2,1,Several days,3762,ok,2a,Feeling down or depressed
-pc4u2ske,5,9,1,Several days,5932,ok,6a,Feeling bad about yourself
-pc4u2ske,6,12,0,Not at all,3771,ok,6d,Feeling that you have let your family down
-pc4u2ske,7,11,0,Not at all,4382,ok,6c,Feeling that you have let yourself down
-pc4u2ske,8,4,1,Several days,3849,ok,3a,Trouble falling or staying asleep
-pc4u2ske,9,13,2,More than half the days,3674,ok,7,Trouble concentrating
-pc4u2ske,10,6,2,More than half the days,3772,ok,4,Feeling tired or having little energy
-pc4u2ske,11,1,2,More than half the days,4073,ok,1,Little interest or pleasure in doing things
-pc4u2ske,12,14,0,Not at all,3749,ok,8a,Moving or speaking slowly
-pc4u2ske,13,15,2,More than half the days,3681,ok,8b,Fidgety or restless
-pc4u2ske,14,3,0,Not at all,3509,ok,2b,Feeling hopeless
-pc4u2ske,15,10,1,Several days,3537,ok,6b,Feeling that you are a failure
-pc4u2ske,16,16,0,Not at all,3476,ok,attn_check,I participated in the Olympic Games of 1974.
-s2tddlj3,1,2,0,Not at all,6724,ok,2a,Feeling down or depressed
-s2tddlj3,2,3,0,Not at all,4274,ok,2b,Feeling hopeless
-s2tddlj3,3,13,1,Several days,3949,ok,7,Trouble concentrating
-s2tddlj3,4,14,0,Not at all,4167,ok,8a,Moving or speaking slowly
-s2tddlj3,5,6,1,Several days,7695,ok,4,Feeling tired or having little energy
-s2tddlj3,6,8,0,Not at all,4315,ok,5b,Overeating
-s2tddlj3,7,7,0,Not at all,7644,ok,5a,Poor appetite
-s2tddlj3,8,15,0,Not at all,3740,ok,8b,Fidgety or restless
-s2tddlj3,9,1,0,Not at all,3568,ok,1,Little interest or pleasure in doing things
-s2tddlj3,10,9,1,Several days,4490,ok,6a,Feeling bad about yourself
-s2tddlj3,11,10,1,Several days,3951,ok,6b,Feeling that you are a failure
-s2tddlj3,12,11,0,Not at all,6010,ok,6c,Feeling that you have let yourself down
-s2tddlj3,13,4,0,Not at all,3844,ok,3a,Trouble falling or staying asleep
-s2tddlj3,14,5,0,Not at all,3864,ok,3b,Sleeping too much
-s2tddlj3,15,12,1,Several days,3884,ok,6d,Feeling that you have let your family down
-s2tddlj3,16,16,0,Not at all,6827,ok,attn_check,I participated in the Olympic Games of 1974.
-sdf2mq45,1,4,1,Several days,7746,ok,3a,Trouble falling or staying asleep
-sdf2mq45,2,14,0,Not at all,9924,ok,8a,Moving or speaking slowly
-sdf2mq45,3,15,1,Several days,5172,ok,8b,Fidgety or restless
-sdf2mq45,4,7,0,Not at all,5360,ok,5a,Poor appetite
-sdf2mq45,5,12,0,Not at all,7845,ok,6d,Feeling that you have let your family down
-sdf2mq45,6,8,0,Not at all,4518,ok,5b,Overeating
-sdf2mq45,7,6,2,More than half the days,12392,ok,4,Feeling tired or having little energy
-sdf2mq45,8,1,1,Several days,8261,ok,1,Little interest or pleasure in doing things
-sdf2mq45,9,3,1,Several days,5642,ok,2b,Feeling hopeless
-sdf2mq45,10,10,0,Not at all,6071,ok,6b,Feeling that you are a failure
-sdf2mq45,11,2,0,Not at all,4695,ok,2a,Feeling down or depressed
-sdf2mq45,12,9,0,Not at all,6252,ok,6a,Feeling bad about yourself
-sdf2mq45,13,13,1,Several days,7067,ok,7,Trouble concentrating
-sdf2mq45,14,11,0,Not at all,6598,ok,6c,Feeling that you have let yourself down
-sdf2mq45,15,5,0,Not at all,5329,ok,3b,Sleeping too much
-sdf2mq45,16,16,0,Not at all,7566,ok,attn_check,I participated in the Olympic Games of 1974.
-ty6pnexp,1,12,0,Not at all,5945,ok,6d,Feeling that you have let your family down
-ty6pnexp,2,7,0,Not at all,3797,ok,5a,Poor appetite
-ty6pnexp,3,8,1,Several days,3822,ok,5b,Overeating
-ty6pnexp,4,13,1,Several days,3587,ok,7,Trouble concentrating
-ty6pnexp,5,15,0,Not at all,4343,ok,8b,Fidgety or restless
-ty6pnexp,6,2,0,Not at all,4198,ok,2a,Feeling down or depressed
-ty6pnexp,7,3,0,Not at all,3631,ok,2b,Feeling hopeless
-ty6pnexp,8,4,1,Several days,4770,ok,3a,Trouble falling or staying asleep
-ty6pnexp,9,10,0,Not at all,5138,ok,6b,Feeling that you are a failure
-ty6pnexp,10,1,0,Not at all,3827,ok,1,Little interest or pleasure in doing things
-ty6pnexp,11,14,0,Not at all,3474,ok,8a,Moving or speaking slowly
-ty6pnexp,12,5,0,Not at all,3837,ok,3b,Sleeping too much
-ty6pnexp,13,9,0,Not at all,3500,ok,6a,Feeling bad about yourself
-ty6pnexp,14,11,0,Not at all,3474,ok,6c,Feeling that you have let yourself down
-ty6pnexp,15,6,2,More than half the days,5277,ok,4,Feeling tired or having little energy
-ty6pnexp,16,16,0,Not at all,3951,ok,attn_check,I participated in the Olympic Games of 1974.
+participant,wave,trial,item,likert_response,likert_response_lable,rt,window_status,item_phq_number,item_phq_text
+6a21c448d4b895e3a5af1a17,1,1,4,2,More than half the days,2653,ok,3a,Trouble falling or staying asleep
+6a21c448d4b895e3a5af1a17,1,2,5,1,Several days,2682,ok,3b,Sleeping too much
+6a21c448d4b895e3a5af1a17,1,3,13,1,Several days,902,ok,7,Trouble concentrating
+6a21c448d4b895e3a5af1a17,1,4,6,2,More than half the days,1618,ok,4,Feeling tired or having little energy
+6a21c448d4b895e3a5af1a17,1,5,9,1,Several days,968,ok,6a,Feeling bad about yourself
+6a21c448d4b895e3a5af1a17,1,6,8,0,Not at all,2175,ok,5b,Overeating
+6a21c448d4b895e3a5af1a17,1,7,3,1,Several days,1076,ok,2b,Feeling hopeless
+6a21c448d4b895e3a5af1a17,1,8,7,1,Several days,530,ok,5a,Poor appetite
+6a21c448d4b895e3a5af1a17,1,9,15,1,Several days,5693,ok,8b,Fidgety or restless
+6a21c448d4b895e3a5af1a17,1,10,10,0,Not at all,2116,ok,6b,Feeling that you are a failure
+6a21c448d4b895e3a5af1a17,1,11,1,2,More than half the days,2720,ok,1,Little interest or pleasure in doing things
+6a21c448d4b895e3a5af1a17,1,12,12,1,Several days,1089,ok,6d,Feeling that you have let your family down
+6a21c448d4b895e3a5af1a17,1,13,11,1,Several days,531,ok,6c,Feeling that you have let yourself down
+6a21c448d4b895e3a5af1a17,1,14,2,2,More than half the days,1016,ok,2a,Feeling down or depressed
+6a21c448d4b895e3a5af1a17,1,15,14,1,Several days,712,ok,8a,Moving or speaking slowly
+69eb8809303534b03afa450d,1,1,8,3,Nearly every day,7309,ok,5b,Overeating
+69eb8809303534b03afa450d,1,2,15,3,Nearly every day,3188,ok,8b,Fidgety or restless
+69eb8809303534b03afa450d,1,3,5,0,Not at all,3966,ok,3b,Sleeping too much
+69eb8809303534b03afa450d,1,4,1,2,More than half the days,2199,ok,1,Little interest or pleasure in doing things
+69eb8809303534b03afa450d,1,5,13,2,More than half the days,1847,ok,7,Trouble concentrating
+69eb8809303534b03afa450d,1,6,11,1,Several days,2319,ok,6c,Feeling that you have let yourself down
+69eb8809303534b03afa450d,1,7,6,3,Nearly every day,2575,ok,4,Feeling tired or having little energy
+69eb8809303534b03afa450d,1,8,4,3,Nearly every day,2892,ok,3a,Trouble falling or staying asleep
+69eb8809303534b03afa450d,1,9,10,2,More than half the days,2887,ok,6b,Feeling that you are a failure
+69eb8809303534b03afa450d,1,10,9,3,Nearly every day,1067,ok,6a,Feeling bad about yourself
+69eb8809303534b03afa450d,1,11,2,3,Nearly every day,1547,ok,2a,Feeling down or depressed
+69eb8809303534b03afa450d,1,12,3,2,More than half the days,1326,ok,2b,Feeling hopeless
+69eb8809303534b03afa450d,1,13,14,1,Several days,1494,ok,8a,Moving or speaking slowly
+69eb8809303534b03afa450d,1,14,12,1,Several days,1694,ok,6d,Feeling that you have let your family down
+69eb8809303534b03afa450d,1,15,7,2,More than half the days,1169,ok,5a,Poor appetite
+6a247019a173b1ab86bbb1ee,1,1,7,2,More than half the days,1630,ok,5a,Poor appetite
+6a247019a173b1ab86bbb1ee,1,2,11,1,Several days,809,ok,6c,Feeling that you have let yourself down
+6a247019a173b1ab86bbb1ee,1,3,4,3,Nearly every day,449,ok,3a,Trouble falling or staying asleep
+6a247019a173b1ab86bbb1ee,1,4,3,1,Several days,3348,ok,2b,Feeling hopeless
+6a247019a173b1ab86bbb1ee,1,5,2,2,More than half the days,1241,ok,2a,Feeling down or depressed
+6a247019a173b1ab86bbb1ee,1,6,8,3,Nearly every day,537,ok,5b,Overeating
+6a247019a173b1ab86bbb1ee,1,7,15,0,Not at all,2828,ok,8b,Fidgety or restless
+6a247019a173b1ab86bbb1ee,1,9,9,2,More than half the days,3237,ok,6a,Feeling bad about yourself
+6a247019a173b1ab86bbb1ee,1,10,13,1,Several days,514,ok,7,Trouble concentrating
+6a247019a173b1ab86bbb1ee,1,11,14,0,Not at all,3245,ok,8a,Moving or speaking slowly
+6a247019a173b1ab86bbb1ee,1,12,5,2,More than half the days,800,ok,3b,Sleeping too much
+6a247019a173b1ab86bbb1ee,1,14,1,1,Several days,1773,ok,1,Little interest or pleasure in doing things
+6a247019a173b1ab86bbb1ee,1,15,6,2,More than half the days,1476,ok,4,Feeling tired or having little energy
+5dcdb60be64aaa07c14065cc,1,1,1,3,Nearly every day,5614,ok,1,Little interest or pleasure in doing things
+5dcdb60be64aaa07c14065cc,1,2,13,1,Several days,2349,ok,7,Trouble concentrating
+5dcdb60be64aaa07c14065cc,1,3,2,2,More than half the days,2301,ok,2a,Feeling down or depressed
+5dcdb60be64aaa07c14065cc,1,4,3,3,Nearly every day,2360,ok,2b,Feeling hopeless
+5dcdb60be64aaa07c14065cc,1,5,4,1,Several days,2590,ok,3a,Trouble falling or staying asleep
+5dcdb60be64aaa07c14065cc,1,6,15,1,Several days,1008,ok,8b,Fidgety or restless
+5dcdb60be64aaa07c14065cc,1,7,8,2,More than half the days,971,ok,5b,Overeating
+5dcdb60be64aaa07c14065cc,1,8,14,0,Not at all,4060,ok,8a,Moving or speaking slowly
+5dcdb60be64aaa07c14065cc,1,9,11,2,More than half the days,1584,ok,6c,Feeling that you have let yourself down
+5dcdb60be64aaa07c14065cc,1,10,10,2,More than half the days,3311,ok,6b,Feeling that you are a failure
+5dcdb60be64aaa07c14065cc,1,11,9,3,Nearly every day,1909,ok,6a,Feeling bad about yourself
+5dcdb60be64aaa07c14065cc,1,12,6,1,Several days,2853,ok,4,Feeling tired or having little energy
+5dcdb60be64aaa07c14065cc,1,13,12,2,More than half the days,1998,ok,6d,Feeling that you have let your family down
+5dcdb60be64aaa07c14065cc,1,14,5,1,Several days,1745,ok,3b,Sleeping too much
+5dcdb60be64aaa07c14065cc,1,15,7,1,Several days,744,ok,5a,Poor appetite
+69ea53a90c6cacb935a68043,1,1,5,0,Not at all,3740,ok,3b,Sleeping too much
+69ea53a90c6cacb935a68043,1,2,3,0,Not at all,1557,ok,2b,Feeling hopeless
+69ea53a90c6cacb935a68043,1,3,9,1,Several days,1056,ok,6a,Feeling bad about yourself
+69ea53a90c6cacb935a68043,1,4,8,0,Not at all,926,ok,5b,Overeating
+69ea53a90c6cacb935a68043,1,5,6,1,Several days,998,ok,4,Feeling tired or having little energy
+69ea53a90c6cacb935a68043,1,6,15,1,Several days,874,ok,8b,Fidgety or restless
+69ea53a90c6cacb935a68043,1,7,4,0,Not at all,1481,ok,3a,Trouble falling or staying asleep
+69ea53a90c6cacb935a68043,1,8,1,1,Several days,1513,ok,1,Little interest or pleasure in doing things
+69ea53a90c6cacb935a68043,1,9,7,0,Not at all,804,ok,5a,Poor appetite
+69ea53a90c6cacb935a68043,1,10,11,1,Several days,1281,ok,6c,Feeling that you have let yourself down
+69ea53a90c6cacb935a68043,1,11,12,1,Several days,1921,ok,6d,Feeling that you have let your family down
+69ea53a90c6cacb935a68043,1,12,10,0,Not at all,1414,ok,6b,Feeling that you are a failure
+69ea53a90c6cacb935a68043,1,13,13,1,Several days,1272,ok,7,Trouble concentrating
+69ea53a90c6cacb935a68043,1,14,14,0,Not at all,1120,ok,8a,Moving or speaking slowly
+69ea53a90c6cacb935a68043,1,15,2,0,Not at all,761,ok,2a,Feeling down or depressed
+652bfffd086dd362bc297eb8,1,1,7,0,Not at all,3005,ok,5a,Poor appetite
+652bfffd086dd362bc297eb8,1,2,10,1,Several days,4111,ok,6b,Feeling that you are a failure
+652bfffd086dd362bc297eb8,1,3,8,0,Not at all,1643,ok,5b,Overeating
+652bfffd086dd362bc297eb8,1,4,15,1,Several days,933,ok,8b,Fidgety or restless
+652bfffd086dd362bc297eb8,1,5,4,0,Not at all,1800,ok,3a,Trouble falling or staying asleep
+652bfffd086dd362bc297eb8,1,6,1,0,Not at all,1451,ok,1,Little interest or pleasure in doing things
+652bfffd086dd362bc297eb8,1,7,2,1,Several days,1559,ok,2a,Feeling down or depressed
+652bfffd086dd362bc297eb8,1,8,3,0,Not at all,895,ok,2b,Feeling hopeless
+652bfffd086dd362bc297eb8,1,9,9,1,Several days,2515,ok,6a,Feeling bad about yourself
+652bfffd086dd362bc297eb8,1,10,6,2,More than half the days,1884,ok,4,Feeling tired or having little energy
+652bfffd086dd362bc297eb8,1,11,14,0,Not at all,846,ok,8a,Moving or speaking slowly
+652bfffd086dd362bc297eb8,1,12,5,0,Not at all,580,ok,3b,Sleeping too much
+652bfffd086dd362bc297eb8,1,13,12,0,Not at all,1112,ok,6d,Feeling that you have let your family down
+652bfffd086dd362bc297eb8,1,14,11,0,Not at all,759,ok,6c,Feeling that you have let yourself down
+6772e0f1846cebdd54673b53,1,1,6,2,More than half the days,3177,ok,4,Feeling tired or having little energy
+6772e0f1846cebdd54673b53,1,2,5,0,Not at all,1084,ok,3b,Sleeping too much
+6772e0f1846cebdd54673b53,1,3,4,1,Several days,1350,ok,3a,Trouble falling or staying asleep
+6772e0f1846cebdd54673b53,1,4,13,0,Not at all,1022,ok,7,Trouble concentrating
+6772e0f1846cebdd54673b53,1,5,1,0,Not at all,1054,ok,1,Little interest or pleasure in doing things
+6772e0f1846cebdd54673b53,1,6,11,0,Not at all,1079,ok,6c,Feeling that you have let yourself down
+6772e0f1846cebdd54673b53,1,7,10,0,Not at all,708,ok,6b,Feeling that you are a failure
+6772e0f1846cebdd54673b53,1,8,7,0,Not at all,1173,ok,5a,Poor appetite
+6772e0f1846cebdd54673b53,1,9,3,0,Not at all,1159,ok,2b,Feeling hopeless
+6772e0f1846cebdd54673b53,1,10,14,0,Not at all,1072,ok,8a,Moving or speaking slowly
+6772e0f1846cebdd54673b53,1,11,8,0,Not at all,2681,ok,5b,Overeating
+6772e0f1846cebdd54673b53,1,12,12,0,Not at all,452,ok,6d,Feeling that you have let your family down
+6772e0f1846cebdd54673b53,1,13,2,0,Not at all,1444,ok,2a,Feeling down or depressed
+6772e0f1846cebdd54673b53,1,14,15,0,Not at all,1158,ok,8b,Fidgety or restless
+6772e0f1846cebdd54673b53,1,15,9,0,Not at all,5772,ok,6a,Feeling bad about yourself
+69f349141b7a57cdd52b671c,1,1,14,1,Several days,3217,ok,8a,Moving or speaking slowly
+69f349141b7a57cdd52b671c,1,2,6,3,Nearly every day,869,ok,4,Feeling tired or having little energy
+69f349141b7a57cdd52b671c,1,3,13,2,More than half the days,2493,ok,7,Trouble concentrating
+69f349141b7a57cdd52b671c,1,4,5,0,Not at all,3095,ok,3b,Sleeping too much
+69f349141b7a57cdd52b671c,1,5,12,3,Nearly every day,933,ok,6d,Feeling that you have let your family down
+69f349141b7a57cdd52b671c,1,6,1,2,More than half the days,1157,ok,1,Little interest or pleasure in doing things
+69f349141b7a57cdd52b671c,1,7,4,3,Nearly every day,1051,ok,3a,Trouble falling or staying asleep
+69f349141b7a57cdd52b671c,1,8,15,1,Several days,1558,ok,8b,Fidgety or restless
+69f349141b7a57cdd52b671c,1,9,8,2,More than half the days,802,ok,5b,Overeating
+69f349141b7a57cdd52b671c,1,10,10,3,Nearly every day,769,ok,6b,Feeling that you are a failure
+69f349141b7a57cdd52b671c,1,11,3,3,Nearly every day,865,ok,2b,Feeling hopeless
+69f349141b7a57cdd52b671c,1,12,2,3,Nearly every day,907,ok,2a,Feeling down or depressed
+69f349141b7a57cdd52b671c,1,13,11,3,Nearly every day,667,ok,6c,Feeling that you have let yourself down
+69f349141b7a57cdd52b671c,1,14,7,3,Nearly every day,539,ok,5a,Poor appetite
+69f349141b7a57cdd52b671c,1,15,9,3,Nearly every day,573,ok,6a,Feeling bad about yourself
+60aad516e34718d318bfb44d,1,1,14,0,Not at all,3897,ok,8a,Moving or speaking slowly
+60aad516e34718d318bfb44d,1,2,12,1,Several days,1989,ok,6d,Feeling that you have let your family down
+60aad516e34718d318bfb44d,1,3,4,0,Not at all,1368,ok,3a,Trouble falling or staying asleep
+60aad516e34718d318bfb44d,1,4,11,1,Several days,2342,ok,6c,Feeling that you have let yourself down
+60aad516e34718d318bfb44d,1,5,13,1,Several days,3124,ok,7,Trouble concentrating
+60aad516e34718d318bfb44d,1,6,8,1,Several days,3539,ok,5b,Overeating
+60aad516e34718d318bfb44d,1,7,7,0,Not at all,740,ok,5a,Poor appetite
+60aad516e34718d318bfb44d,1,8,1,1,Several days,4548,ok,1,Little interest or pleasure in doing things
+60aad516e34718d318bfb44d,1,9,6,1,Several days,2085,ok,4,Feeling tired or having little energy
+60aad516e34718d318bfb44d,1,10,5,3,Nearly every day,3333,ok,3b,Sleeping too much
+60aad516e34718d318bfb44d,1,11,15,0,Not at all,2644,ok,8b,Fidgety or restless
+60aad516e34718d318bfb44d,1,12,2,1,Several days,1020,ok,2a,Feeling down or depressed
+60aad516e34718d318bfb44d,1,13,3,1,Several days,1282,ok,2b,Feeling hopeless
+60aad516e34718d318bfb44d,1,14,9,1,Several days,1094,ok,6a,Feeling bad about yourself
+60aad516e34718d318bfb44d,1,15,10,1,Several days,3170,ok,6b,Feeling that you are a failure
+69ea53a90c6cacb935a68043,2,1,13,1,Several days,1371,ok,7,Trouble concentrating
+69ea53a90c6cacb935a68043,2,2,3,0,Not at all,597,ok,2b,Feeling hopeless
+69ea53a90c6cacb935a68043,2,3,8,0,Not at all,471,ok,5b,Overeating
+69ea53a90c6cacb935a68043,2,4,11,1,Several days,3227,ok,6c,Feeling that you have let yourself down
+69ea53a90c6cacb935a68043,2,5,12,1,Several days,753,ok,6d,Feeling that you have let your family down
+69ea53a90c6cacb935a68043,2,6,14,1,Several days,793,ok,8a,Moving or speaking slowly
+69ea53a90c6cacb935a68043,2,7,15,1,Several days,1747,ok,8b,Fidgety or restless
+69ea53a90c6cacb935a68043,2,8,10,1,Several days,306,ok,6b,Feeling that you are a failure
+69ea53a90c6cacb935a68043,2,9,6,2,More than half the days,731,ok,4,Feeling tired or having little energy
+69ea53a90c6cacb935a68043,2,10,2,0,Not at all,617,ok,2a,Feeling down or depressed
+69ea53a90c6cacb935a68043,2,11,7,0,Not at all,843,ok,5a,Poor appetite
+69ea53a90c6cacb935a68043,2,12,9,1,Several days,519,ok,6a,Feeling bad about yourself
+69ea53a90c6cacb935a68043,2,13,1,1,Several days,675,ok,1,Little interest or pleasure in doing things
+69ea53a90c6cacb935a68043,2,14,5,0,Not at all,397,ok,3b,Sleeping too much
+69ea53a90c6cacb935a68043,2,15,4,0,Not at all,698,ok,3a,Trouble falling or staying asleep
+6a247019a173b1ab86bbb1ee,2,1,6,3,Nearly every day,1786,ok,4,Feeling tired or having little energy
+6a247019a173b1ab86bbb1ee,2,2,11,2,More than half the days,940,ok,6c,Feeling that you have let yourself down
+6a247019a173b1ab86bbb1ee,2,3,7,2,More than half the days,2301,ok,5a,Poor appetite
+6a247019a173b1ab86bbb1ee,2,4,1,2,More than half the days,4710,ok,1,Little interest or pleasure in doing things
+6a247019a173b1ab86bbb1ee,2,5,13,2,More than half the days,9428,ok,7,Trouble concentrating
+6a247019a173b1ab86bbb1ee,2,6,12,3,Nearly every day,1069,ok,6d,Feeling that you have let your family down
+6a247019a173b1ab86bbb1ee,2,7,15,0,Not at all,4737,ok,8b,Fidgety or restless
+6a247019a173b1ab86bbb1ee,2,8,5,2,More than half the days,6377,ok,3b,Sleeping too much
+6a247019a173b1ab86bbb1ee,2,9,4,3,Nearly every day,1269,ok,3a,Trouble falling or staying asleep
+6a247019a173b1ab86bbb1ee,2,10,2,2,More than half the days,1566,ok,2a,Feeling down or depressed
+6a247019a173b1ab86bbb1ee,2,12,9,2,More than half the days,4709,ok,6a,Feeling bad about yourself
+6a247019a173b1ab86bbb1ee,2,13,10,0,Not at all,1022,ok,6b,Feeling that you are a failure
+6a247019a173b1ab86bbb1ee,2,14,14,0,Not at all,989,ok,8a,Moving or speaking slowly
+6a247019a173b1ab86bbb1ee,2,15,3,1,Several days,723,ok,2b,Feeling hopeless
+69f349141b7a57cdd52b671c,2,1,3,3,Nearly every day,1512,ok,2b,Feeling hopeless
+69f349141b7a57cdd52b671c,2,2,11,3,Nearly every day,1384,ok,6c,Feeling that you have let yourself down
+69f349141b7a57cdd52b671c,2,3,4,3,Nearly every day,3530,ok,3a,Trouble falling or staying asleep
+69f349141b7a57cdd52b671c,2,4,8,1,Several days,1060,ok,5b,Overeating
+69f349141b7a57cdd52b671c,2,5,7,2,More than half the days,810,ok,5a,Poor appetite
+69f349141b7a57cdd52b671c,2,6,14,1,Several days,4208,ok,8a,Moving or speaking slowly
+69f349141b7a57cdd52b671c,2,7,10,3,Nearly every day,9453,ok,6b,Feeling that you are a failure
+69f349141b7a57cdd52b671c,2,8,15,1,Several days,1830,ok,8b,Fidgety or restless
+69f349141b7a57cdd52b671c,2,9,12,2,More than half the days,820,ok,6d,Feeling that you have let your family down
+69f349141b7a57cdd52b671c,2,10,6,3,Nearly every day,454,ok,4,Feeling tired or having little energy
+69f349141b7a57cdd52b671c,2,11,13,2,More than half the days,3170,ok,7,Trouble concentrating
+69f349141b7a57cdd52b671c,2,12,5,0,Not at all,728,ok,3b,Sleeping too much
+69f349141b7a57cdd52b671c,2,13,2,3,Nearly every day,2836,ok,2a,Feeling down or depressed
+69f349141b7a57cdd52b671c,2,14,9,3,Nearly every day,1129,ok,6a,Feeling bad about yourself
+69f349141b7a57cdd52b671c,2,15,1,2,More than half the days,3569,ok,1,Little interest or pleasure in doing things
+5dcdb60be64aaa07c14065cc,2,1,7,1,Several days,2354,ok,5a,Poor appetite
+5dcdb60be64aaa07c14065cc,2,2,9,3,Nearly every day,1804,ok,6a,Feeling bad about yourself
+5dcdb60be64aaa07c14065cc,2,3,10,3,Nearly every day,1414,ok,6b,Feeling that you are a failure
+5dcdb60be64aaa07c14065cc,2,4,2,3,Nearly every day,797,ok,2a,Feeling down or depressed
+5dcdb60be64aaa07c14065cc,2,5,13,0,Not at all,3606,ok,7,Trouble concentrating
+5dcdb60be64aaa07c14065cc,2,6,12,3,Nearly every day,780,ok,6d,Feeling that you have let your family down
+5dcdb60be64aaa07c14065cc,2,7,4,1,Several days,3779,ok,3a,Trouble falling or staying asleep
+5dcdb60be64aaa07c14065cc,2,8,8,2,More than half the days,1668,ok,5b,Overeating
+5dcdb60be64aaa07c14065cc,2,9,15,0,Not at all,730,ok,8b,Fidgety or restless
+5dcdb60be64aaa07c14065cc,2,10,11,2,More than half the days,805,ok,6c,Feeling that you have let yourself down
+5dcdb60be64aaa07c14065cc,2,11,5,1,Several days,1059,ok,3b,Sleeping too much
+5dcdb60be64aaa07c14065cc,2,12,3,3,Nearly every day,823,ok,2b,Feeling hopeless
+5dcdb60be64aaa07c14065cc,2,13,1,3,Nearly every day,666,ok,1,Little interest or pleasure in doing things
+5dcdb60be64aaa07c14065cc,2,14,14,0,Not at all,726,ok,8a,Moving or speaking slowly
+5dcdb60be64aaa07c14065cc,2,15,6,2,More than half the days,811,ok,4,Feeling tired or having little energy
+6a21c448d4b895e3a5af1a17,2,1,10,1,Several days,4269,ok,6b,Feeling that you are a failure
+6a21c448d4b895e3a5af1a17,2,2,7,1,Several days,635,ok,5a,Poor appetite
+6a21c448d4b895e3a5af1a17,2,3,9,1,Several days,534,ok,6a,Feeling bad about yourself
+6a21c448d4b895e3a5af1a17,2,4,5,0,Not at all,1528,ok,3b,Sleeping too much
+6a21c448d4b895e3a5af1a17,2,5,4,2,More than half the days,754,ok,3a,Trouble falling or staying asleep
+6a21c448d4b895e3a5af1a17,2,6,2,1,Several days,478,ok,2a,Feeling down or depressed
+6a21c448d4b895e3a5af1a17,2,7,8,0,Not at all,562,ok,5b,Overeating
+6a21c448d4b895e3a5af1a17,2,8,12,0,Not at all,2401,ok,6d,Feeling that you have let your family down
+6a21c448d4b895e3a5af1a17,2,9,6,2,More than half the days,2148,ok,4,Feeling tired or having little energy
+6a21c448d4b895e3a5af1a17,2,10,11,1,Several days,2762,ok,6c,Feeling that you have let yourself down
+6a21c448d4b895e3a5af1a17,2,11,1,2,More than half the days,4119,ok,1,Little interest or pleasure in doing things
+6a21c448d4b895e3a5af1a17,2,12,15,1,Several days,897,ok,8b,Fidgety or restless
+6a21c448d4b895e3a5af1a17,2,13,13,1,Several days,580,ok,7,Trouble concentrating
+6a21c448d4b895e3a5af1a17,2,14,3,1,Several days,1657,ok,2b,Feeling hopeless
+6a21c448d4b895e3a5af1a17,2,15,14,0,Not at all,1076,ok,8a,Moving or speaking slowly
+60aad516e34718d318bfb44d,2,1,14,0,Not at all,5968,ok,8a,Moving or speaking slowly
+60aad516e34718d318bfb44d,2,2,3,1,Several days,996,ok,2b,Feeling hopeless
+60aad516e34718d318bfb44d,2,3,4,0,Not at all,1379,ok,3a,Trouble falling or staying asleep
+60aad516e34718d318bfb44d,2,4,12,1,Several days,1987,ok,6d,Feeling that you have let your family down
+60aad516e34718d318bfb44d,2,5,6,1,Several days,4595,ok,4,Feeling tired or having little energy
+60aad516e34718d318bfb44d,2,6,10,3,Nearly every day,2424,ok,6b,Feeling that you are a failure
+60aad516e34718d318bfb44d,2,7,5,3,Nearly every day,876,ok,3b,Sleeping too much
+60aad516e34718d318bfb44d,2,8,9,1,Several days,769,ok,6a,Feeling bad about yourself
+60aad516e34718d318bfb44d,2,9,11,1,Several days,1992,ok,6c,Feeling that you have let yourself down
+60aad516e34718d318bfb44d,2,10,15,0,Not at all,844,ok,8b,Fidgety or restless
+60aad516e34718d318bfb44d,2,11,1,1,Several days,2558,ok,1,Little interest or pleasure in doing things
+60aad516e34718d318bfb44d,2,12,8,1,Several days,1461,ok,5b,Overeating
+60aad516e34718d318bfb44d,2,13,13,1,Several days,1310,ok,7,Trouble concentrating
+60aad516e34718d318bfb44d,2,14,2,1,Several days,892,ok,2a,Feeling down or depressed
+60aad516e34718d318bfb44d,2,15,7,0,Not at all,1123,ok,5a,Poor appetite
+652bfffd086dd362bc297eb8,2,1,15,3,Nearly every day,5191,ok,8b,Fidgety or restless
+652bfffd086dd362bc297eb8,2,4,8,0,Not at all,1290,ok,5b,Overeating
+652bfffd086dd362bc297eb8,2,6,10,1,Several days,3377,ok,6b,Feeling that you are a failure
+652bfffd086dd362bc297eb8,2,7,9,1,Several days,2139,ok,6a,Feeling bad about yourself
+652bfffd086dd362bc297eb8,2,8,6,3,Nearly every day,2965,ok,4,Feeling tired or having little energy
+652bfffd086dd362bc297eb8,2,10,3,0,Not at all,3388,ok,2b,Feeling hopeless
+652bfffd086dd362bc297eb8,2,11,13,3,Nearly every day,1605,ok,7,Trouble concentrating
+652bfffd086dd362bc297eb8,2,12,14,0,Not at all,890,ok,8a,Moving or speaking slowly
+652bfffd086dd362bc297eb8,2,13,7,0,Not at all,608,ok,5a,Poor appetite
+652bfffd086dd362bc297eb8,2,14,5,0,Not at all,668,ok,3b,Sleeping too much
+652bfffd086dd362bc297eb8,2,15,2,1,Several days,1199,ok,2a,Feeling down or depressed
+6772e0f1846cebdd54673b53,2,1,13,0,Not at all,1301,ok,7,Trouble concentrating
+6772e0f1846cebdd54673b53,2,2,14,0,Not at all,1276,ok,8a,Moving or speaking slowly
+6772e0f1846cebdd54673b53,2,3,12,0,Not at all,1301,ok,6d,Feeling that you have let your family down
+6772e0f1846cebdd54673b53,2,4,1,0,Not at all,852,ok,1,Little interest or pleasure in doing things
+6772e0f1846cebdd54673b53,2,5,7,0,Not at all,452,ok,5a,Poor appetite
+6772e0f1846cebdd54673b53,2,6,10,0,Not at all,391,ok,6b,Feeling that you are a failure
+6772e0f1846cebdd54673b53,2,7,2,0,Not at all,408,ok,2a,Feeling down or depressed
+6772e0f1846cebdd54673b53,2,8,4,2,More than half the days,1398,ok,3a,Trouble falling or staying asleep
+6772e0f1846cebdd54673b53,2,9,5,0,Not at all,465,ok,3b,Sleeping too much
+6772e0f1846cebdd54673b53,2,10,15,0,Not at all,615,ok,8b,Fidgety or restless
+6772e0f1846cebdd54673b53,2,11,9,0,Not at all,892,ok,6a,Feeling bad about yourself
+6772e0f1846cebdd54673b53,2,12,8,0,Not at all,1546,ok,5b,Overeating
+6772e0f1846cebdd54673b53,2,13,6,0,Not at all,421,ok,4,Feeling tired or having little energy
+6772e0f1846cebdd54673b53,2,14,3,0,Not at all,426,ok,2b,Feeling hopeless
+6772e0f1846cebdd54673b53,2,15,11,0,Not at all,4077,ok,6c,Feeling that you have let yourself down
+69eb8809303534b03afa450d,2,1,11,3,Nearly every day,4355,ok,6c,Feeling that you have let yourself down
+69eb8809303534b03afa450d,2,2,5,0,Not at all,6481,ok,3b,Sleeping too much
+69eb8809303534b03afa450d,2,3,14,0,Not at all,1816,ok,8a,Moving or speaking slowly
+69eb8809303534b03afa450d,2,4,4,3,Nearly every day,3062,ok,3a,Trouble falling or staying asleep
+69eb8809303534b03afa450d,2,5,15,3,Nearly every day,1118,ok,8b,Fidgety or restless
+69eb8809303534b03afa450d,2,6,2,3,Nearly every day,2099,ok,2a,Feeling down or depressed
+69eb8809303534b03afa450d,2,7,1,1,Several days,3497,ok,1,Little interest or pleasure in doing things
+69eb8809303534b03afa450d,2,8,8,3,Nearly every day,3333,ok,5b,Overeating
+69eb8809303534b03afa450d,2,9,6,3,Nearly every day,1845,ok,4,Feeling tired or having little energy
+69eb8809303534b03afa450d,2,10,3,3,Nearly every day,2572,ok,2b,Feeling hopeless
+69eb8809303534b03afa450d,2,11,9,3,Nearly every day,1258,ok,6a,Feeling bad about yourself
+69eb8809303534b03afa450d,2,12,12,3,Nearly every day,1803,ok,6d,Feeling that you have let your family down
+69eb8809303534b03afa450d,2,13,10,3,Nearly every day,1105,ok,6b,Feeling that you are a failure
+69eb8809303534b03afa450d,2,14,13,3,Nearly every day,1080,ok,7,Trouble concentrating
+69eb8809303534b03afa450d,2,15,7,3,Nearly every day,1029,ok,5a,Poor appetite
