@@ -1,16 +1,16 @@
 #### FILTER DEMOGRAPHICS TO THE ANALYZED SAMPLE ####
 
-demographics_raw <- read_csv(file.path(raw_dir, "demographics_raw.csv"), show_col_types = FALSE)
+demographics_raw <- read_csv(file.path(raw_dir, "demographic.csv"), show_col_types = FALSE)
 
 retained_participants <- read_csv(
   file.path(processed_dir, "likert_processed.csv"),
   show_col_types = FALSE
 ) |>
-  distinct(participant_id) |>
-  pull(participant_id)
+  distinct(participant) |>
+  pull(participant)
 
 demographics_processed <- demographics_raw |>
-  filter(participant_id %in% retained_participants) |>
+  filter(participant %in% retained_participants) |>
   mutate(
     sex                  = factor(sex),
     ethnicity_simplified = factor(ethnicity_simplified),
@@ -19,7 +19,7 @@ demographics_processed <- demographics_raw |>
     employment_status    = factor(employment_status),
     time_taken_min       = round(time_taken / 60, 1)
   ) |>
-  arrange(participant_id)
+  arrange(participant)
 
 write_csv(demographics_processed, file.path(processed_dir, "demographics_processed.csv"))
 

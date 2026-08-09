@@ -1,6 +1,6 @@
 #### BUILD ITEM CODE -> INTEGER LOOKUP ####
 
-data_raw_file <- file.path(raw_dir, "data_raw.csv")
+data_raw_file <- file.path(artifacts_dir, "data_raw.csv")
 data_raw <- read_csv(data_raw_file, show_col_types = FALSE, guess_max = Inf)
 
 item_order <- c(
