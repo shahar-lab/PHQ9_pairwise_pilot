@@ -1,63 +1,83 @@
-#### PREP CLINICAL REPORT: CONSISTENCY + HEADER ####
+#### PREP CHOICE CONSISTENCY (PER WAVE) ####
+# two distinct metrics, both per subject:
+# (1) ordering_consistency - 2-way {beta*u_A, beta*u_B} softmax restricted to
+#     non-skip trials only, so it isolates how reliably the subject orders
+#     symptoms from how often they decline to choose. chance = 0.50.
+# (2) model_fit - 3-way softmax {beta*u_A, beta*u_B, tau} over ALL trials
+#     (including skips), i.e. overall posterior-predictive fit of the model
+#     to this subject's full response pattern, not an ordering measure.
 
-# Choice consistency: for each trial and posterior draw, evaluate the 3-way
-# softmax (A / B / None) at whichever outcome the participant actually chose,
-# then average across trials (per draw) and summarise across draws. This
-# replaces the binary plogis(beta * abs(u_left - u_right)) formula, which does
-# not generalise to the 3-way categorical likelihood.
-df_consistency <- map_dfr(df_subject_lookup$subject, function(s) {
-  trials  <- df |> filter(subject == s)
-  u_left  <- u_draws_mat[, sprintf("u_matrix[%d,%d]", s, trials$left_item)]
-  u_right <- u_draws_mat[, sprintf("u_matrix[%d,%d]", s, trials$right_item)]
-  beta_s  <- as.numeric(beta_draws_mat[, sprintf("beta[%d]", s)])
-  tau_s   <- as.numeric(tau_draws_mat[, sprintf("tau[%d]", s)])
+prep_consistency <- function(fit, df_wave, wave_label) {
+  u_mat    <- fit$draws("u_matrix", format = "draws_matrix")
+  beta_mat <- fit$draws("beta", format = "draws_matrix")
+  tau_mat  <- fit$draws("tau", format = "draws_matrix")
 
-  exp_A    <- exp(beta_s * u_left)
-  exp_B    <- exp(beta_s * u_right)
-  exp_none <- exp(tau_s)
-  denom    <- exp_A + exp_B + exp_none
+  df_cons <- map_dfr(df_subject_lookup$subject, function(s) {
+    trials <- df_wave |> filter(subject == s)
 
-  prob_chosen <- matrix(NA_real_, nrow = nrow(u_left), ncol = ncol(u_left))
-  for (t in seq_len(ncol(u_left))) {
-    prob_chosen[, t] <- switch(trials$choice[t],
-                               exp_A[, t] / denom[, t],
-                               exp_B[, t] / denom[, t],
-                               exp_none  / denom[, t])
-  }
+    u_A    <- u_mat[, sprintf("u_matrix[%d,%d]", s, trials$left_item)]
+    u_B    <- u_mat[, sprintf("u_matrix[%d,%d]", s, trials$right_item)]
+    beta_s <- as.numeric(beta_mat[, sprintf("beta[%d]", s)])
+    tau_s  <- as.numeric(tau_mat[, sprintf("tau[%d]", s)])
 
-  cons_draws <- rowMeans(prob_chosen)
-  tibble(subject     = s,
-         consistency = median(cons_draws),
-         cons_lo     = quantile(cons_draws, 0.05),
-         cons_hi     = quantile(cons_draws, 0.95))
-}) |>
-  left_join(df_subject_lookup, by = "subject") |>
-  mutate(verdict = case_when(
-    consistency < 0.70 ~ "low - choices near random; rely on severity score and interview",
-    consistency < 0.85 ~ "moderate - broad tiers informative, exact positions less so",
-    TRUE               ~ "high - ordering can be discussed with confidence"))
+    log_w_A    <- beta_s * u_A
+    log_w_B    <- beta_s * u_B
+    log_w_none <- matrix(tau_s, nrow = nrow(u_A), ncol = ncol(u_A))
 
-write_csv(df_consistency |> select(participant_id, consistency, cons_lo, cons_hi, verdict),
-          file.path(artifacts_dir, "consistency_summary.csv"))
+    # 3-way model fit (all trials, including skips)
+    denom_3way <- exp(log_w_A) + exp(log_w_B) + exp(log_w_none)
+    p_A_3way    <- exp(log_w_A) / denom_3way
+    p_B_3way    <- exp(log_w_B) / denom_3way
+    p_none_3way <- exp(log_w_none) / denom_3way
 
-df_header <- map_dfr(df_subject_lookup$participant_id, function(pid) {
-  cons <- df_consistency |> filter(participant_id == pid)
-  sev  <- df_severity |> filter(participant_id == pid)
-  thr  <- df_threshold |> filter(participant_id == pid)
+    p_chosen_3way <- matrix(NA_real_, nrow = nrow(u_A), ncol = ncol(u_A))
+    for (k in seq_len(ncol(u_A))) {
+      p_chosen_3way[, k] <- switch(as.character(trials$choice[k]),
+                                   "1" = p_A_3way[, k],
+                                   "2" = p_B_3way[, k],
+                                   "3" = p_none_3way[, k])
+    }
+    model_fit_draws <- rowMeans(p_chosen_3way)
 
-  minimal_note <- if (sev$band == "Minimal")
-    "Note: minimal overall burden - ladder shows relative ranking only" else
-      NULL
+    # 2-way ordering-only fit (non-skip trials only, tau/None dropped entirely)
+    non_skip <- trials$choice != 3
+    if (sum(non_skip) == 0) {
+      ordering_draws <- NA_real_
+    } else {
+      denom_2way <- exp(log_w_A[, non_skip, drop = FALSE]) + exp(log_w_B[, non_skip, drop = FALSE])
+      p_A_2way   <- exp(log_w_A[, non_skip, drop = FALSE]) / denom_2way
+      p_B_2way   <- exp(log_w_B[, non_skip, drop = FALSE]) / denom_2way
 
-  tibble(participant_id = pid, header_text = paste(c(
-    paste0("Participant ", pid),
-    "",
-    paste0("Overall severity: ", toupper(sev$band),
-           "  (likert total ", sev$likert_total, "/45)"),
-    paste0("Choice consistency: ", sprintf("%.0f%%", cons$consistency * 100),
-           " - ", cons$verdict),
-    paste0("Burden threshold: ", thr$n_above, " of ", n_items,
-           " symptoms clear it [", thr$n_above_lo, "-", thr$n_above_hi, "]",
-           " - ", thr$verdict),
-    minimal_note), collapse = "\n"))
-})
+      choice_non_skip <- trials$choice[non_skip]
+      p_chosen_2way <- matrix(NA_real_, nrow = nrow(u_A), ncol = sum(non_skip))
+      for (k in seq_len(sum(non_skip))) {
+        p_chosen_2way[, k] <- if (choice_non_skip[k] == 1) p_A_2way[, k] else p_B_2way[, k]
+      }
+      ordering_draws <- rowMeans(p_chosen_2way)
+    }
+
+    tibble(subject             = s,
+           model_fit           = median(model_fit_draws),
+           model_fit_lo        = quantile(model_fit_draws, 0.05),
+           model_fit_hi        = quantile(model_fit_draws, 0.95),
+           ordering_consistency = if (all(is.na(ordering_draws))) NA_real_ else median(ordering_draws),
+           ordering_cons_lo     = if (all(is.na(ordering_draws))) NA_real_ else quantile(ordering_draws, 0.05),
+           ordering_cons_hi     = if (all(is.na(ordering_draws))) NA_real_ else quantile(ordering_draws, 0.95),
+           n_non_skip           = sum(non_skip))
+  }) |>
+    left_join(df_subject_lookup, by = "subject") |>
+    mutate(verdict = case_when(
+      n_non_skip == 0             ~ "no ordering choices made - skipped every pair",
+      ordering_consistency < 0.60  ~ "low - choices near random; rely on severity score and interview",
+      ordering_consistency <= 0.80 ~ "moderate - broad tiers informative, exact positions less so",
+      TRUE                         ~ "high - ordering can be discussed with confidence"))
+  # ASSUMED[no wording given]: model_fit has no verdict text of its own since
+  # it is a diagnostic of overall model fit (including skip behaviour), not a
+  # clinician-facing ordering-reliability judgement.
+
+  write_csv(df_cons, file.path(artifacts_dir, paste0("consistency_summary_", wave_label, ".csv")))
+  df_cons
+}
+
+consistency_wave1 <- prep_consistency(fit_wave1, df_pairwise_wave1, "wave1")
+consistency_wave2 <- prep_consistency(fit_wave2, df_pairwise_wave2, "wave2")

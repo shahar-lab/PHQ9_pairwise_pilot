@@ -1,22 +1,35 @@
-# Analysis Notebook: Bradley-Terry Beta-Tau Model (Pairwise PHQ Pilot, Real Data)
+# Analysis Notebook: Bradley-Terry Beta-Tau Model (Pairwise PHQ Pilot, Two-Wave Test-Retest)
 
-**Model:** `models/bradley_terry_beta_tau/bradley_terry_beta_tau.stan` (hierarchical Bradley-Terry model with subject-level utilities, choice sensitivity beta, and a subject-level no-choice/burden threshold tau)
-**Date Created:** 2026-07-25
+**Model:** `models/bradley_terry_beta_tau/bradley_terry_beta_tau.stan` (unchanged; hierarchical Bradley-Terry model with subject-level utilities, choice sensitivity beta, and a subject-level no-choice/burden threshold tau)
+**Date Updated:** 2026-07-28
+
+## 0. Design change from the single-wave version (this revision)
+
+* The model is now fit **independently, twice** - once on wave 1 rows, once on wave 2 rows of `data/processed/pairwise_processed.csv` - not as a joint/pooled model. Every derived quantity (posterior draws, burden threshold, consistency, ladder/tier data, header text) is computed once per wave.
+* The participant key changed from `participant_id` to `participant` (a prolific PID). All 9 participants in the current data appear in both waves (full overlap, no dropouts).
+* `subject` (1..9) and `item` (1..15) indices are built once from the shared 9-participant / 15-item set and reused identically in both waves' `stan_data`, so subject/item indices refer to the same person/PHQ item across waves. `subject_lookup.csv` and `item_lookup.csv` are written once (shared), not duplicated per wave.
+* The previously-dropped artifact trial (`p3j7wasb`, `window_status == "left"`) no longer exists under the `participant` key in the current data (0 matches, and no `window_status == "left"` rows exist at all) - no trial is dropped for this reason in this run.
+* Fits saved to `artifacts/beta_tau_fit_wave1.rds` / `_wave2.rds`; per-wave derived CSVs use `participant` as the id column: `u_median_summary_wave{1,2}.csv`, `burden_threshold_summary_wave{1,2}.csv`, `consistency_summary_wave{1,2}.csv`.
+* Deliverables: (1) `clinical_report.pdf` (+ per-participant PNGs) - one page per participant, left half = Time 1 panels (A/B/C/D), right half = Time 2 panels, combined with patchwork; the old standalone tau/burden gauge panel (E) is dropped since the threshold is already drawn on the ladder (B). (2) `utility_scatter_time1_vs_time2.pdf`/`.png` - one panel per participant (9 total, ordered by descending Time-1 beta), Time 1 vs Time 2 posterior-median item utility, each participant in their own colour, with each panel's Time 1/Time 2 beta and tau posterior medians printed above it.
+
+The remainder of this notebook (below) documents the original single-wave fit; its modeling/plotting logic (choice coding, burden threshold `u* = tau/beta`, consistency formula, tiering rule) is unchanged and applied identically per wave in the two-wave version above.
 
 ## 1. Hypotheses
 * Extends `analysis/beta_utility_pairwise` (binary A/B choice) to the real 3-way choice data (A / B / None), so that genuine non-response/avoidance ("skip") trials inform a subject-level burden threshold tau rather than being discarded.
 * Posterior item utilities and beta should behave consistently with the 2-choice model; tau should separate subjects who skip more/less often after accounting for utility and beta.
 
 ## 2. Data & Stan Structure
-* Reads `data/processed/pairwise_processed.csv` (840 trials) and `data/processed/likert_processed.csv` (no data copied locally).
-* Exactly one trial is dropped: participant `p3j7wasb`, trial 96, `window_status == "left"` (an 18s-RT trial where the window lost focus mid-trial but a choice was still logged) - judged a focus-loss artifact, not a genuine response or skip. Every other trial is kept (839 trials), including all `skipped == TRUE` trials (125 of them), which are coded `choice = 3` (None) rather than dropped.
+*This section describes the current two-wave run; see §0 for the design change from the original single-wave version that the numbers below supersede.*
+* Reads `data/processed/pairwise_processed.csv` and `data/processed/likert_processed.csv` (no data copied locally), split into wave 1 and wave 2 rows and modeled independently per wave.
+* The artifact-trial exclusion (`p3j7wasb`, `window_status == "left"`) no longer applies under the current `participant` key - 0 trials match this condition in the current data, so no trial is dropped for this reason in this run (see §0 and `prep_data.R`'s `ASSUMED` note). All other trials are kept, including `skipped == TRUE` trials, which are coded `choice = 3` (None) rather than dropped.
 * `choice` coding for Stan's `categorical_logit`: 1 = A (`chosen_side == "left"`), 2 = B (`chosen_side == "right"`), 3 = None (`chosen_side == "skip"`).
-* `subject` = 1..8 alphabetical index of `participant_id` (lookup saved to `artifacts/subject_lookup.csv`); all 8 pilot participants are included (unlike `beta_utility_pairwise`, which only retained 4 after its stricter filter).
-* Items 1..15 are contiguous in the pairwise data; `N_options = 15` (lookup with PHQ text saved to `artifacts/item_lookup.csv`). Likert item 16 is an attention check, excluded from the severity total.
+* `subject` = 1..9 alphabetical index of `participant` (a prolific PID; lookup saved once to `artifacts/subject_lookup.csv`, shared across both waves). All 9 participants in the current data are included, and the same 9 appear in both waves.
+* Items 1..15 are contiguous in the pairwise data; `N_options = 15` (lookup with PHQ text saved once to `artifacts/item_lookup.csv`, shared across both waves). Likert item 16 is an attention check, excluded from the severity total.
 * `offer_A = left_item`, `offer_B = right_item`.
-* Sampling: cmdstanr, 4 chains, 1000 warmup / 1000 sampling; fit saved to `artifacts/beta_tau_fit.rds`; `fit$diagnostic_summary()` saved to `artifacts/diagnostic_summary.rds`.
+* Sampling: cmdstanr, 4 chains, 1000 warmup / 1000 sampling, run independently per wave; fits saved to `artifacts/beta_tau_fit_wave1.rds` / `_wave2.rds`; `fit$diagnostic_summary()` saved to `artifacts/diagnostic_summary_wave1.rds` / `_wave2.rds`; a diagnostics PDF (ess/rhat summary table, trankplot, pairs plot) is saved per wave to `output/diagnostic_wave1.pdf` / `_wave2.pdf`.
 
 ## 3. Figures (output/)
+*This section describes the original single-wave version's figures; see §0 for the design change - the two-wave version drops the standalone `beta_posteriors`/`tau_posteriors` plots and panel (E) burden-threshold gauge entirely (the threshold is drawn on the ladder in panel B instead), and produces `clinical_report.pdf` (Time 1 / Time 2 side by side, panels A-D only) and `utility_scatter_time1_vs_time2.pdf` in their place.*
 * `beta_posteriors` - subject-level beta posteriors plus the population median beta, `exp(mu_log_beta)`, combined in one ggdist plot (population + all 8 subjects). Paul Tol muted palette used (9 distributions exceeds Okabe-Ito's 8-group ceiling).
 * `tau_posteriors` - subject-level tau posteriors plus the population value `mu_tau` (already on the natural/normal scale, no transform), combined in one ggdist plot in the same style.
 * `clinical_report` - adapted from `beta_utility_pairwise`'s v3 clinical report design (multi-page PDF + per-page PNGs, one page per participant): (A) minimal header - overall severity band, choice consistency verdict, burden threshold verdict; (B) burden ladder - items sorted by posterior median utility with 90% HDI, tiered by a successive-difference cut (P(u_(k) > u_(k+1)) >= 0.90), likert tile strip, **plus the burden threshold drawn as a dashed vertical line with its 90% CI shaded**; (C) overall-depression thermometer (likert sum, PHQ-9-rescaled severity bands); (D) consistency gauge; (E) burden threshold gauge.
