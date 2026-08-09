@@ -1,0 +1,49 @@
+participant,header_text
+5dcdb60be64aaa07c14065cc,"Time 1 - Participant 5dcdb60be64aaa07c14065cc
+
+Overall severity: MODERATELY SEVERE  (likert total 25/45)
+Symptom differentiation (sigma_u): 3.31 [2.15, 5.27] - moderate - broad tiers informative, exact positions less so
+Burden threshold: 12 of 15 symptoms clear the bar [11, 14] - permissive"
+60aad516e34718d318bfb44d,"Time 1 - Participant 60aad516e34718d318bfb44d
+
+Overall severity: MILD  (likert total 13/45)
+Symptom differentiation (sigma_u): 3.73 [2.30, 6.15] - moderate - broad tiers informative, exact positions less so
+Burden threshold: never declined a pair - one-sided upper bound only (15 of 15 symptoms clear the bar [13, 15])"
+652bfffd086dd362bc297eb8,"Time 1 - Participant 652bfffd086dd362bc297eb8
+
+Overall severity: MINIMAL  (likert total 6/45)
+Symptom differentiation (sigma_u): 1.90 [1.18, 3.06] - low - little differentiation between symptoms; may reflect genuinely similar burden across symptoms or reduced engagement, which this measure cannot distinguish
+Burden threshold: 15 of 15 symptoms clear the bar [14, 15] - permissive
+Note: minimal overall burden - ladder shows relative ranking only"
+6772e0f1846cebdd54673b53,"Time 1 - Participant 6772e0f1846cebdd54673b53
+
+Overall severity: MINIMAL  (likert total 3/45)
+Symptom differentiation (sigma_u): 5.54 [3.46, 9.46] - high - clearly differentiated between symptoms; ordering can be discussed with confidence
+Burden threshold: 4 of 15 symptoms clear the bar [3, 4] - selective
+Note: minimal overall burden - ladder shows relative ranking only"
+69ea53a90c6cacb935a68043,"Time 1 - Participant 69ea53a90c6cacb935a68043
+
+Overall severity: MINIMAL  (likert total 7/45)
+Symptom differentiation (sigma_u): 6.69 [3.80, 13.46] - high - clearly differentiated between symptoms; ordering can be discussed with confidence
+Burden threshold: 7 of 15 symptoms clear the bar [6, 8] - balanced
+Note: minimal overall burden - ladder shows relative ranking only"
+69eb8809303534b03afa450d,"Time 1 - Participant 69eb8809303534b03afa450d
+
+Overall severity: MODERATELY SEVERE  (likert total 31/45)
+Symptom differentiation (sigma_u): 0.59 [0.25, 1.15] - low - little differentiation between symptoms; may reflect genuinely similar burden across symptoms or reduced engagement, which this measure cannot distinguish
+Burden threshold: never declined a pair - one-sided upper bound only (15 of 15 symptoms clear the bar [15, 15])"
+69f349141b7a57cdd52b671c,"Time 1 - Participant 69f349141b7a57cdd52b671c
+
+Overall severity: SEVERE  (likert total 35/45)
+Symptom differentiation (sigma_u): 2.22 [1.44, 3.51] - moderate - broad tiers informative, exact positions less so
+Burden threshold: 14 of 15 symptoms clear the bar [13, 15] - permissive"
+6a21c448d4b895e3a5af1a17,"Time 1 - Participant 6a21c448d4b895e3a5af1a17
+
+Overall severity: MODERATE  (likert total 17/45)
+Symptom differentiation (sigma_u): 2.64 [1.65, 4.22] - moderate - broad tiers informative, exact positions less so
+Burden threshold: never declined a pair - one-sided upper bound only (15 of 15 symptoms clear the bar [14, 15])"
+6a247019a173b1ab86bbb1ee,"Time 1 - Participant 6a247019a173b1ab86bbb1ee
+
+Overall severity: MODERATE  (likert total 20/45)
+Symptom differentiation (sigma_u): 2.18 [1.37, 3.51] - low - little differentiation between symptoms; may reflect genuinely similar burden across symptoms or reduced engagement, which this measure cannot distinguish
+Burden threshold: never declined a pair - one-sided upper bound only (15 of 15 symptoms clear the bar [14, 15])"

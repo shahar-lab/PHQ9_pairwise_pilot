@@ -1,0 +1,10 @@
+subject,thr,thr_lo,thr_hi,n_above,n_above_lo,n_above_hi,sigma_u,participant,n_trials,n_skips,never_skipped,verdict
+1,-2.878985,-4.15464,-1.8516565000000007,12,10,13,3.93323,5dcdb60be64aaa07c14065cc,104,6,FALSE,permissive
+2,NA,NA,-5.197014000000004,15,13,15,4.301895,60aad516e34718d318bfb44d,102,0,TRUE,never declined a pair - one-sided upper bound only
+3,-4.15732,-6.259712,-2.7451814999999997,15,13,15,2.13115,652bfffd086dd362bc297eb8,84,1,FALSE,permissive
+4,6.40399,4.240132,10.086605,2,2,2,5.289705,6772e0f1846cebdd54673b53,104,79,FALSE,selective
+5,-0.5281065,-1.7639875,0.8304713999999994,8,8,9,5.51034,69ea53a90c6cacb935a68043,103,21,FALSE,balanced
+6,NA,NA,-3.744095,15,15,15,0.9089845000000001,69eb8809303534b03afa450d,105,0,TRUE,never declined a pair - one-sided upper bound only
+7,-4.893135,-7.336714499999999,-3.244344000000001,14,12,15,2.67985,69f349141b7a57cdd52b671c,104,1,FALSE,permissive
+8,-5.70331,-8.707085,-3.7995270000000008,13,13,15,4.3423300000000005,6a21c448d4b895e3a5af1a17,103,1,FALSE,permissive
+9,NA,NA,-3.778968,15,15,15,1.864225,6a247019a173b1ab86bbb1ee,90,0,TRUE,never declined a pair - one-sided upper bound only

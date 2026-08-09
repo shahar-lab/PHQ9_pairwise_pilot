@@ -1,0 +1,136 @@
+subject,item,u_median,participant,item_phq_text
+1,1,3.521195,5dcdb60be64aaa07c14065cc,Little interest or pleasure in doing things
+1,2,3.4853750000000003,5dcdb60be64aaa07c14065cc,Feeling down or depressed
+1,3,4.319795,5dcdb60be64aaa07c14065cc,Feeling hopeless
+1,4,-0.2688215,5dcdb60be64aaa07c14065cc,Trouble falling or staying asleep
+1,5,-1.3983400000000001,5dcdb60be64aaa07c14065cc,Sleeping too much
+1,6,-0.838264,5dcdb60be64aaa07c14065cc,Feeling tired or having little energy
+1,7,-1.9702549999999999,5dcdb60be64aaa07c14065cc,Poor appetite
+1,8,-0.839277,5dcdb60be64aaa07c14065cc,Overeating
+1,9,0.8474875,5dcdb60be64aaa07c14065cc,Feeling bad about yourself
+1,10,2.112955,5dcdb60be64aaa07c14065cc,Feeling that you are a failure
+1,11,1.4623249999999999,5dcdb60be64aaa07c14065cc,Feeling that you have let yourself down
+1,12,3.474385,5dcdb60be64aaa07c14065cc,Feeling that you have let your family down
+1,13,-5.022795,5dcdb60be64aaa07c14065cc,Trouble concentrating
+1,14,-3.476205,5dcdb60be64aaa07c14065cc,Moving or speaking slowly
+1,15,-4.985094999999999,5dcdb60be64aaa07c14065cc,Fidgety or restless
+2,1,0.5015725,60aad516e34718d318bfb44d,Little interest or pleasure in doing things
+2,2,2.37696,60aad516e34718d318bfb44d,Feeling down or depressed
+2,3,2.380205,60aad516e34718d318bfb44d,Feeling hopeless
+2,4,-6.66085,60aad516e34718d318bfb44d,Trouble falling or staying asleep
+2,5,4.766845,60aad516e34718d318bfb44d,Sleeping too much
+2,6,2.32213,60aad516e34718d318bfb44d,Feeling tired or having little energy
+2,7,-3.849915,60aad516e34718d318bfb44d,Poor appetite
+2,8,-0.482151,60aad516e34718d318bfb44d,Overeating
+2,9,4.75043,60aad516e34718d318bfb44d,Feeling bad about yourself
+2,10,3.84675,60aad516e34718d318bfb44d,Feeling that you are a failure
+2,11,1.468345,60aad516e34718d318bfb44d,Feeling that you have let yourself down
+2,12,-1.21411,60aad516e34718d318bfb44d,Feeling that you have let your family down
+2,13,-2.04387,60aad516e34718d318bfb44d,Trouble concentrating
+2,14,-2.924385,60aad516e34718d318bfb44d,Moving or speaking slowly
+2,15,-4.92991,60aad516e34718d318bfb44d,Fidgety or restless
+3,1,-0.5476730000000001,652bfffd086dd362bc297eb8,Little interest or pleasure in doing things
+3,2,0.15639,652bfffd086dd362bc297eb8,Feeling down or depressed
+3,3,-1.446895,652bfffd086dd362bc297eb8,Feeling hopeless
+3,4,-1.423375,652bfffd086dd362bc297eb8,Trouble falling or staying asleep
+3,5,-0.534817,652bfffd086dd362bc297eb8,Sleeping too much
+3,6,3.1692299999999998,652bfffd086dd362bc297eb8,Feeling tired or having little energy
+3,7,-1.9271099999999999,652bfffd086dd362bc297eb8,Poor appetite
+3,8,-2.467505,652bfffd086dd362bc297eb8,Overeating
+3,9,1.604265,652bfffd086dd362bc297eb8,Feeling bad about yourself
+3,10,1.7014049999999998,652bfffd086dd362bc297eb8,Feeling that you are a failure
+3,11,0.18941000000000002,652bfffd086dd362bc297eb8,Feeling that you have let yourself down
+3,12,0.31479599999999996,652bfffd086dd362bc297eb8,Feeling that you have let your family down
+3,13,1.940175,652bfffd086dd362bc297eb8,Trouble concentrating
+3,14,-1.538875,652bfffd086dd362bc297eb8,Moving or speaking slowly
+3,15,0.6935255,652bfffd086dd362bc297eb8,Fidgety or restless
+4,1,-2.170205,6772e0f1846cebdd54673b53,Little interest or pleasure in doing things
+4,2,-2.1127599999999997,6772e0f1846cebdd54673b53,Feeling down or depressed
+4,3,-2.32113,6772e0f1846cebdd54673b53,Feeling hopeless
+4,4,10.75685,6772e0f1846cebdd54673b53,Trouble falling or staying asleep
+4,5,-2.203565,6772e0f1846cebdd54673b53,Sleeping too much
+4,6,7.402950000000001,6772e0f1846cebdd54673b53,Feeling tired or having little energy
+4,7,-2.23437,6772e0f1846cebdd54673b53,Poor appetite
+4,8,6.60582,6772e0f1846cebdd54673b53,Overeating
+4,9,-2.249275,6772e0f1846cebdd54673b53,Feeling bad about yourself
+4,10,-2.18841,6772e0f1846cebdd54673b53,Feeling that you are a failure
+4,11,5.169805,6772e0f1846cebdd54673b53,Feeling that you have let yourself down
+4,12,-2.377055,6772e0f1846cebdd54673b53,Feeling that you have let your family down
+4,13,-2.23513,6772e0f1846cebdd54673b53,Trouble concentrating
+4,14,-2.2326550000000003,6772e0f1846cebdd54673b53,Moving or speaking slowly
+4,15,-2.192525,6772e0f1846cebdd54673b53,Fidgety or restless
+5,1,7.064555,69ea53a90c6cacb935a68043,Little interest or pleasure in doing things
+5,2,-6.307024999999999,69ea53a90c6cacb935a68043,Feeling down or depressed
+5,3,-6.304705,69ea53a90c6cacb935a68043,Feeling hopeless
+5,4,-2.41025,69ea53a90c6cacb935a68043,Trouble falling or staying asleep
+5,5,-6.231865,69ea53a90c6cacb935a68043,Sleeping too much
+5,6,3.785125,69ea53a90c6cacb935a68043,Feeling tired or having little energy
+5,7,-6.152945,69ea53a90c6cacb935a68043,Poor appetite
+5,8,-6.257035,69ea53a90c6cacb935a68043,Overeating
+5,9,5.311095,69ea53a90c6cacb935a68043,Feeling bad about yourself
+5,10,-1.54721,69ea53a90c6cacb935a68043,Feeling that you are a failure
+5,11,9.191895,69ea53a90c6cacb935a68043,Feeling that you have let yourself down
+5,12,12.219100000000001,69ea53a90c6cacb935a68043,Feeling that you have let your family down
+5,13,1.7435200000000002,69ea53a90c6cacb935a68043,Trouble concentrating
+5,14,-0.429435,69ea53a90c6cacb935a68043,Moving or speaking slowly
+5,15,-1.5679699999999999,69ea53a90c6cacb935a68043,Fidgety or restless
+6,1,0.00973961,69eb8809303534b03afa450d,Little interest or pleasure in doing things
+6,2,0.6961775,69eb8809303534b03afa450d,Feeling down or depressed
+6,3,-0.009624075,69eb8809303534b03afa450d,Feeling hopeless
+6,4,-0.4392735,69eb8809303534b03afa450d,Trouble falling or staying asleep
+6,5,0.00103743,69eb8809303534b03afa450d,Sleeping too much
+6,6,0.34888600000000003,69eb8809303534b03afa450d,Feeling tired or having little energy
+6,7,-0.1398745,69eb8809303534b03afa450d,Poor appetite
+6,8,0.45315399999999995,69eb8809303534b03afa450d,Overeating
+6,9,-0.29949950000000003,69eb8809303534b03afa450d,Feeling bad about yourself
+6,10,0.135629,69eb8809303534b03afa450d,Feeling that you are a failure
+6,11,-0.286447,69eb8809303534b03afa450d,Feeling that you have let yourself down
+6,12,-0.288655,69eb8809303534b03afa450d,Feeling that you have let your family down
+6,13,-0.43771550000000004,69eb8809303534b03afa450d,Trouble concentrating
+6,14,0.133353,69eb8809303534b03afa450d,Moving or speaking slowly
+6,15,0.14047349999999997,69eb8809303534b03afa450d,Fidgety or restless
+7,1,2.400505,69f349141b7a57cdd52b671c,Little interest or pleasure in doing things
+7,2,0.275733,69f349141b7a57cdd52b671c,Feeling down or depressed
+7,3,1.88742,69f349141b7a57cdd52b671c,Feeling hopeless
+7,4,1.0425200000000001,69f349141b7a57cdd52b671c,Trouble falling or staying asleep
+7,5,-3.861245,69f349141b7a57cdd52b671c,Sleeping too much
+7,6,0.1956475,69f349141b7a57cdd52b671c,Feeling tired or having little energy
+7,7,-1.63532,69f349141b7a57cdd52b671c,Poor appetite
+7,8,-1.12655,69f349141b7a57cdd52b671c,Overeating
+7,9,1.244685,69f349141b7a57cdd52b671c,Feeling bad about yourself
+7,10,2.35273,69f349141b7a57cdd52b671c,Feeling that you are a failure
+7,11,1.90027,69f349141b7a57cdd52b671c,Feeling that you have let yourself down
+7,12,-0.6620295,69f349141b7a57cdd52b671c,Feeling that you have let your family down
+7,13,1.254115,69f349141b7a57cdd52b671c,Trouble concentrating
+7,14,-2.89961,69f349141b7a57cdd52b671c,Moving or speaking slowly
+7,15,-2.19189,69f349141b7a57cdd52b671c,Fidgety or restless
+8,1,1.45596,6a21c448d4b895e3a5af1a17,Little interest or pleasure in doing things
+8,2,3.52731,6a21c448d4b895e3a5af1a17,Feeling down or depressed
+8,3,2.110875,6a21c448d4b895e3a5af1a17,Feeling hopeless
+8,4,3.516895,6a21c448d4b895e3a5af1a17,Trouble falling or staying asleep
+8,5,-2.040355,6a21c448d4b895e3a5af1a17,Sleeping too much
+8,6,2.7963500000000003,6a21c448d4b895e3a5af1a17,Feeling tired or having little energy
+8,7,-0.657129,6a21c448d4b895e3a5af1a17,Poor appetite
+8,8,-4.646075,6a21c448d4b895e3a5af1a17,Overeating
+8,9,-0.960094,6a21c448d4b895e3a5af1a17,Feeling bad about yourself
+8,10,0.995958,6a21c448d4b895e3a5af1a17,Feeling that you are a failure
+8,11,-0.3880295,6a21c448d4b895e3a5af1a17,Feeling that you have let yourself down
+8,12,-1.37664,6a21c448d4b895e3a5af1a17,Feeling that you have let your family down
+8,13,-0.488764,6a21c448d4b895e3a5af1a17,Trouble concentrating
+8,14,-3.32141,6a21c448d4b895e3a5af1a17,Moving or speaking slowly
+8,15,-0.486239,6a21c448d4b895e3a5af1a17,Fidgety or restless
+9,1,1.444865,6a247019a173b1ab86bbb1ee,Little interest or pleasure in doing things
+9,2,1.138755,6a247019a173b1ab86bbb1ee,Feeling down or depressed
+9,3,-1.151665,6a247019a173b1ab86bbb1ee,Feeling hopeless
+9,4,1.80013,6a247019a173b1ab86bbb1ee,Trouble falling or staying asleep
+9,5,-0.0031729,6a247019a173b1ab86bbb1ee,Sleeping too much
+9,6,2.80617,6a247019a173b1ab86bbb1ee,Feeling tired or having little energy
+9,7,-0.7478864999999999,6a247019a173b1ab86bbb1ee,Poor appetite
+9,8,2.9224550000000002,6a247019a173b1ab86bbb1ee,Overeating
+9,9,0.192105,6a247019a173b1ab86bbb1ee,Feeling bad about yourself
+9,10,0.1066995,6a247019a173b1ab86bbb1ee,Feeling that you are a failure
+9,11,-0.7528635,6a247019a173b1ab86bbb1ee,Feeling that you have let yourself down
+9,12,-2.99621,6a247019a173b1ab86bbb1ee,Feeling that you have let your family down
+9,13,0.908067,6a247019a173b1ab86bbb1ee,Trouble concentrating
+9,14,-1.60558,6a247019a173b1ab86bbb1ee,Moving or speaking slowly
+9,15,-3.9284350000000003,6a247019a173b1ab86bbb1ee,Fidgety or restless

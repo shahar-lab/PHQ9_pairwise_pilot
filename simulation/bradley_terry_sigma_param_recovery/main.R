@@ -1,0 +1,33 @@
+rm(list = ls())
+
+#### SETUP ####
+
+library(here)
+library(tidyverse)
+library(cmdstanr)
+library(posterior)
+library(ggplot2)
+library(patchwork)
+
+project_root  <- here::here()
+code_dir      <- file.path(project_root, "simulation", "bradley_terry_sigma_param_recovery", "code")
+artifacts_dir <- file.path(project_root, "simulation", "bradley_terry_sigma_param_recovery", "artifacts")
+output_dir    <- file.path(project_root, "simulation", "bradley_terry_sigma_param_recovery", "output")
+model_r_path  <- file.path(project_root, "models", "bradley_terry_sigma", "bradley_terry_sigma.R")
+model_path    <- file.path(project_root, "models", "bradley_terry_sigma", "bradley_terry_sigma.stan")
+
+dir.create(artifacts_dir, showWarnings = FALSE, recursive = TRUE)
+dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
+
+# Loads sim.block(), the mechanistic data-generating function for this model.
+source(model_r_path)
+
+#### EXECUTE PIPELINE ####
+
+source(file.path(code_dir, "simulated_data.R"))
+source(file.path(code_dir, "fit_model.R"))
+source(file.path(code_dir, "recover_compare.R"))
+source(file.path(code_dir, "plot_u_recovery.R"))
+source(file.path(code_dir, "plot_sigma_u_recovery.R"))
+source(file.path(code_dir, "plot_tau_recovery.R"))
+source(file.path(code_dir, "plot_sigma_u_tau_identifiability.R"))
