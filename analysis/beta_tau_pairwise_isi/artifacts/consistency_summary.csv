@@ -1,0 +1,11 @@
+participant_id,consistency,cons_lo,cons_hi,verdict
+21spnup1,0.82016941060156,0.6607654054709882,0.8761088248330302,"moderate - broad tiers informative, exact positions less so"
+cq766ytu,0.9693612332479598,0.7908492888997326,0.9999999747459469,high - ordering can be discussed with confidence
+fbb2ey03,0.9666032151644963,0.7899802404443963,0.999999995413011,high - ordering can be discussed with confidence
+fen3v8xc,0.967901261392393,0.7774786722298578,0.9999999989944245,high - ordering can be discussed with confidence
+hc7933hm,0.528722682619188,0.4237246245040536,0.6085423977331886,low - choices near random; rely on severity score and interview
+jc7bmnd5,0.9657211530172984,0.796005535209418,0.9999999756518834,high - ordering can be discussed with confidence
+mdjfc2an,0.962826646444336,0.7820031357608869,0.9999972192130975,high - ordering can be discussed with confidence
+ntenp1hr,0.5783044973919393,0.3895818779414495,0.6604516803535697,low - choices near random; rely on severity score and interview
+thu3357s,0.9673431403536836,0.7922593335097713,0.9999999799127004,high - ordering can be discussed with confidence
+uo5f2a6q,0.9654465812760479,0.781001391647007,0.9999989928242621,high - ordering can be discussed with confidence

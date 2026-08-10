@@ -35,16 +35,30 @@ if (length(excluded_participants) > 0) {
 
 #### APPLY PARTICIPANT EXCLUSION ####
 
-likert_processed <- likert |>
+likert_after_participant <- likert |>
   filter(!participant_id %in% excluded_participants)
 
-pairwise_processed <- pairwise |>
+pairwise_after_participant <- pairwise |>
   filter(!participant_id %in% excluded_participants)
 
-cat("likert:   ", nrow(likert), "->", nrow(likert_processed),
-    "rows (", nrow(likert) - nrow(likert_processed), "removed )\n")
-cat("pairwise: ", nrow(pairwise), "->", nrow(pairwise_processed),
-    "rows (", nrow(pairwise) - nrow(pairwise_processed), "removed )\n")
+cat("likert:   ", nrow(likert), "->", nrow(likert_after_participant),
+    "rows (", nrow(likert) - nrow(likert_after_participant), "removed )\n")
+cat("pairwise: ", nrow(pairwise), "->", nrow(pairwise_after_participant),
+    "rows (", nrow(pairwise) - nrow(pairwise_after_participant), "removed )\n")
+
+#### TRIAL-LEVEL EXCLUSION ####
+# Excluded if: rt < rt_min_ms (drops the trial, not the participant)
+
+likert_processed <- likert_after_participant |>
+  filter(rt >= rt_min_ms)
+
+pairwise_processed <- pairwise_after_participant |>
+  filter(rt >= rt_min_ms)
+
+cat("likert:   ", nrow(likert_after_participant), "->", nrow(likert_processed),
+    "rows (", nrow(likert_after_participant) - nrow(likert_processed), "fast-RT trials removed )\n")
+cat("pairwise: ", nrow(pairwise_after_participant), "->", nrow(pairwise_processed),
+    "rows (", nrow(pairwise_after_participant) - nrow(pairwise_processed), "fast-RT trials removed )\n")
 
 write_csv(likert_processed, file.path(processed_dir, "likert_processed.csv"))
 write_csv(pairwise_processed, file.path(processed_dir, "pairwise_processed.csv"))

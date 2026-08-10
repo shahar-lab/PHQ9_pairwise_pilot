@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(stat -c '%y %s %n' \"d:/OneDrive - Tel-Aviv University/github/PHQ9_pairwise_pilot/analysis/beta_tau_per_pairwise/output/clinical_report.pdf\" 2>&1)",
+      "Read(//d/OneDrive - Tel-Aviv University/github/PHQ9_pairwise_pilot/**)",
+      "Bash(git checkout *)",
+      "Bash(git status *)",
+      "Bash(awk '{print $1, $2}')",
+      "Bash(rm \"Rplots.pdf\" && git status --porcelain=v1 | wc -l)",
+      "Bash(awk -F, 'NR==1{for\\(i=1;i<=NF;i++\\) if\\($i ~ /subject|participant|prolific|id/\\) print i, $i}' preprocessing/artifacts/data_raw.csv)",
+      "Bash(awk -F'/' '{print $1\"/\"$2}')"
+    ],
+    "additionalDirectories": [
+      "D:\\OneDrive - Tel-Aviv University\\github\\PHQ9_pairwise_pilot"
+    ]
+  }
+}

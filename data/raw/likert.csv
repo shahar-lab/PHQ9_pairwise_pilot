@@ -1,0 +1,81 @@
+participant_id,trial,item,likert_response,likert_response_lable,rt,window_status,window_left_ms,item_phq_number,item_phq_text
+21spnup1,1,1,0,None,2912,ok,0,1,Difficulty falling asleep
+21spnup1,2,2,0,None,909,ok,0,2,Difficulty staying asleep
+21spnup1,3,3,1,Mild,2736,ok,0,3,Problem waking up too early in the morning
+21spnup1,4,4,0,Very Satisfied,1787,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+21spnup1,5,5,0,Not At All Interfering,30302,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+21spnup1,6,6,0,Not At All Noticeable,1877,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+21spnup1,7,7,0,Not At All,864,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+21spnup1,8,9,0,None,1472,ok,0,attn_check,I participated in the Olympic Games of 1974.
+cq766ytu,1,1,0,None,12584,ok,0,1,Difficulty falling asleep
+cq766ytu,2,2,3,Severe,2919,ok,0,2,Difficulty staying asleep
+cq766ytu,3,3,1,Mild,1318,ok,0,3,Problem waking up too early in the morning
+cq766ytu,4,4,4,Very Dissatisfied,4166,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+cq766ytu,5,5,4,Very Much Interfering,1180,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+cq766ytu,6,6,2,Somewhat Noticeable,1867,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+cq766ytu,7,7,2,Somewhat,2907,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+cq766ytu,8,9,0,None,939,ok,0,attn_check,I participated in the Olympic Games of 1974.
+fbb2ey03,1,1,2,Moderate,8562,ok,0,1,Difficulty falling asleep
+fbb2ey03,2,2,2,Moderate,3778,ok,0,2,Difficulty staying asleep
+fbb2ey03,3,3,3,Severe,7723,ok,0,3,Problem waking up too early in the morning
+fbb2ey03,4,4,3,Dissatisfied,14290,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+fbb2ey03,5,5,3,Much Interfering,5060,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+fbb2ey03,6,6,4,Very Much Noticeable,3654,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+fbb2ey03,7,7,3,Much,3452,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+fbb2ey03,8,9,0,None,10489,ok,0,attn_check,I participated in the Olympic Games of 1974.
+fen3v8xc,1,1,1,Mild,1875,ok,0,1,Difficulty falling asleep
+fen3v8xc,2,2,1,Mild,1628,ok,0,2,Difficulty staying asleep
+fen3v8xc,3,3,2,Moderate,3130,ok,0,3,Problem waking up too early in the morning
+fen3v8xc,4,4,1,Satisfied,2596,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+fen3v8xc,5,5,1,A Little Interfering,1696,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+fen3v8xc,6,6,1,A Little Noticeable,2262,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+fen3v8xc,7,7,0,Not At All,1212,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+fen3v8xc,8,9,0,None,1229,ok,0,attn_check,I participated in the Olympic Games of 1974.
+hc7933hm,1,1,2,Moderate,2145,ok,0,1,Difficulty falling asleep
+hc7933hm,2,2,2,Moderate,2870,ok,0,2,Difficulty staying asleep
+hc7933hm,3,3,1,Mild,1391,ok,0,3,Problem waking up too early in the morning
+hc7933hm,4,4,3,Dissatisfied,950,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+hc7933hm,5,5,2,Somewhat Interfering,3206,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+hc7933hm,6,6,0,Not At All Noticeable,1864,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+hc7933hm,7,7,0,Not At All,1704,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+hc7933hm,8,9,0,None,5672,ok,0,attn_check,I participated in the Olympic Games of 1974.
+jc7bmnd5,1,1,0,None,4917,ok,0,1,Difficulty falling asleep
+jc7bmnd5,2,2,3,Severe,2944,ok,0,2,Difficulty staying asleep
+jc7bmnd5,3,3,3,Severe,6426,ok,0,3,Problem waking up too early in the morning
+jc7bmnd5,4,4,4,Very Dissatisfied,4893,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+jc7bmnd5,5,5,3,Much Interfering,6221,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+jc7bmnd5,6,6,2,Somewhat Noticeable,5169,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+jc7bmnd5,7,7,2,Somewhat,4297,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+jc7bmnd5,8,9,0,None,10522,ok,0,attn_check,I participated in the Olympic Games of 1974.
+mdjfc2an,1,1,2,Moderate,5435,ok,0,1,Difficulty falling asleep
+mdjfc2an,2,2,1,Mild,728,ok,0,2,Difficulty staying asleep
+mdjfc2an,3,3,1,Mild,639,ok,0,3,Problem waking up too early in the morning
+mdjfc2an,4,4,3,Dissatisfied,2027,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+mdjfc2an,5,5,2,Somewhat Interfering,2047,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+mdjfc2an,6,6,1,A Little Noticeable,1274,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+mdjfc2an,7,7,2,Somewhat,843,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+mdjfc2an,8,9,0,None,909,ok,0,attn_check,I participated in the Olympic Games of 1974.
+ntenp1hr,1,1,1,Mild,13652,ok,0,1,Difficulty falling asleep
+ntenp1hr,2,2,1,Mild,3817,ok,0,2,Difficulty staying asleep
+ntenp1hr,3,3,0,None,515,ok,0,3,Problem waking up too early in the morning
+ntenp1hr,4,4,1,Satisfied,2466,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+ntenp1hr,5,5,0,Not At All Interfering,10001,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+ntenp1hr,6,6,0,Not At All Noticeable,4084,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+ntenp1hr,7,7,0,Not At All,1798,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+ntenp1hr,8,9,0,None,2083,ok,0,attn_check,I participated in the Olympic Games of 1974.
+thu3357s,1,1,1,Mild,7882,ok,0,1,Difficulty falling asleep
+thu3357s,2,2,0,None,440,ok,0,2,Difficulty staying asleep
+thu3357s,3,3,3,Severe,2307,ok,0,3,Problem waking up too early in the morning
+thu3357s,4,4,1,Satisfied,1595,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+thu3357s,5,5,1,A Little Interfering,1460,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+thu3357s,6,6,1,A Little Noticeable,621,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+thu3357s,7,7,0,Not At All,2094,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+thu3357s,8,9,0,None,1682,ok,0,attn_check,I participated in the Olympic Games of 1974.
+uo5f2a6q,1,1,1,Mild,6839,ok,0,1,Difficulty falling asleep
+uo5f2a6q,2,2,1,Mild,2894,ok,0,2,Difficulty staying asleep
+uo5f2a6q,3,3,2,Moderate,14540,ok,0,3,Problem waking up too early in the morning
+uo5f2a6q,4,4,3,Dissatisfied,1632,ok,0,4,How SATISFIED/dissatisfied are you with your current sleep pattern?
+uo5f2a6q,5,5,2,Somewhat Interfering,1599,ok,0,5,"To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)"
+uo5f2a6q,6,6,0,Not At All Noticeable,1335,ok,0,6,How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?
+uo5f2a6q,7,7,1,A Little,2942,ok,0,7,How WORRIED/distressed are you about your current sleep problem?
+uo5f2a6q,8,9,0,None,11118,ok,0,attn_check,I participated in the Olympic Games of 1974.

@@ -1,0 +1,203 @@
+"trial_type","trial_index","plugin_version","time_elapsed","participant_id","session","prolific_pid","prolific_study_id","prolific_session_id","screen_w","screen_h","timestamp","window_left_ms","window_status","rt","stimulus","response","success","phase","iti_phase","phase_trial_num","item_number","item_text","response_device","stim_onset_ms","clickable_onset_ms","rt_from_stim_ms","rt_ms","response_label","response_score","left_item_number","left_item_text","right_item_number","right_item_text","pair_repetition_index","fixation_onset_ms","chosen_side","chosen_item_number","chosen_item_text","skipped","feedback_text"
+"pavlovia","0","null","714","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:13:44.613Z","0","ok","","","","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-keyboard-response","1","2.1.0","8125","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:13:52.023Z","0","ok","7406","
+    <div class=""screen-text"">
+      <h1>Welcome</h1>
+      <p>Thank you for taking part. In this study we will ask you to answer
+      a few short questions about your sleep quality. The goal is to learn
+      more about the diversity of sleeping problems.</p>
+      <p>It should take roughly <strong>10 minutes</strong>.</p>
+      <p class=""center muted"">Press the spacebar (or Enter) to continue.</p>
+    </div>"," ","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","2","2.1.0","50060","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:33.958Z","0","ok","41922","
+    <div class=""screen-text"">
+      <h1>Before we begin</h1>
+      <ul>
+        <li>Please turn off your mobile phone.</li>
+        <li>Please make sure you're in a quiet environment.</li>
+      </ul>
+      <p>We need your full attention. Thank you for participation.</p>
+      <p class=""center muted"">Click ""Continue"" to enter full screen.</p>
+    </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"fullscreen","3","2.1.0","52891","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:36.789Z","0","ok","1813","","","true","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","4","2.1.0","55683","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:39.581Z","0","ok","2789","
+      <div class=""screen-text reveal"">
+        <h1>About these questions</h1>
+        <p>We will ask you a few questions about your sleep quality. Please answer as <strong>truthfully</strong> as you can.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","5","2.1.0","58333","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:42.231Z","0","ok","2646","
+      <div class=""screen-text reveal"">
+        <h1>About these questions</h1>
+        <p>We will ask you a few questions about your sleep quality. Please answer as <strong>truthfully</strong> as you can.</p>
+        <p><strong>There's no rush.</strong> This is a short study. Take your time.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","6","2.1.0","60451","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:44.349Z","0","ok","2114","
+      <div class=""screen-text reveal"">
+        <h1>About these questions</h1>
+        <p>We will ask you a few questions about your sleep quality. Please answer as <strong>truthfully</strong> as you can.</p>
+        <p><strong>There's no rush.</strong> This is a short study. Take your time.</p>
+        <p>Some questions may look familiar.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","7","2.1.0","61966","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:45.865Z","0","ok","1512","
+      <div class=""screen-text reveal"">
+        <h1>About these questions</h1>
+        <p>We will ask you a few questions about your sleep quality. Please answer as <strong>truthfully</strong> as you can.</p>
+        <p><strong>There's no rush.</strong> This is a short study. Take your time.</p>
+        <p>Some questions may look familiar.</p>
+        <p>This is completely anonymous.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","8","2.1.0","68222","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:52.120Z","0","ok","6252","
+    <div class=""screen-text"">
+      <h1>A couple of things to note</h1>
+      <ul>
+        <li>You should use your mouse cursor to select your option.</li>
+        <li>There is a slight delay from the moment an item appears to the moment you
+        can take action. This is to help you concentrate and read things through.
+        Please be patient and make sure to engage fully in the questions.</li>
+      </ul>
+    </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-keyboard-response","9","2.1.0","69860","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:53.758Z","0","ok","1636","
+    <div class=""screen-text"">
+      <h1>Let's start</h1>
+      <p class=""center"">We're about to begin. Good luck!</p>
+      <p class=""center""><strong>Press the spacebar to begin.</strong></p>
+    </div>"," ","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","10","2.1.0","73014","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:56.912Z","0","ok","3151","
+      <div class=""screen-text"">
+        <h1>Part 1 out of 2</h1>
+        <p>Please take your time to answer the following questions about your sleep <strong>in the last month</strong>.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-keyboard-response","11","2.1.0","75025","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:14:58.923Z","0","ok","null","","null","","iti","likert","1","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","12","2.1.0","82946","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:06.844Z","0","ok","7917","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>Please rate the SEVERITY of your sleep difficulties:</p>
+      </div>
+      <div class=""likert-item"">Difficulty falling asleep</div>","0","","likert","","1","1","Difficulty falling asleep","mouse","75819","80834","7917","2917","None","0","","","","","","","","","","",""
+"html-keyboard-response","13","2.1.0","84960","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:08.858Z","0","ok","null","","null","","iti","likert","2","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","14","2.1.0","90909","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:14.807Z","0","ok","5944","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>Please rate the SEVERITY of your sleep difficulties:</p>
+      </div>
+      <div class=""likert-item"">Difficulty staying asleep</div>","3","","likert","","2","2","Difficulty staying asleep","mouse","85753","90754","5944","944","Severe","3","","","","","","","","","","",""
+"html-keyboard-response","15","2.1.0","92920","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:16.818Z","0","ok","null","","null","","iti","likert","3","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","16","2.1.0","102350","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:26.248Z","0","ok","9426","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>Please rate the SEVERITY of your sleep difficulties:</p>
+      </div>
+      <div class=""likert-item"">Problem waking up too early in the morning</div>","3","","likert","","3","3","Problem waking up too early in the morning","mouse","93712","98719","9426","4426","Severe","3","","","","","","","","","","",""
+"html-keyboard-response","17","2.1.0","104360","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:28.259Z","0","ok","null","","null","","iti","likert","4","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","18","2.1.0","112257","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:36.155Z","0","ok","7893","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>&nbsp;</p>
+      </div>
+      <div class=""likert-item"">How SATISFIED/dissatisfied are you with your current sleep pattern?</div>","4","","likert","","4","4","How SATISFIED/dissatisfied are you with your current sleep pattern?","mouse","105153","110161","7893","2893","Very Dissatisfied","4","","","","","","","","","","",""
+"html-keyboard-response","19","2.1.0","114265","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:38.163Z","0","ok","null","","null","","iti","likert","5","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","20","2.1.0","123490","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:47.388Z","0","ok","9221","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>&nbsp;</p>
+      </div>
+      <div class=""likert-item"">To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)</div>","3","","likert","","5","5","To what extent do you consider your sleep problem to INTERFERE with your daily functioning? (e.g. daytime fatigue, ability to function at work/daily chores, concentration, memory, mood.)","mouse","115057","120060","9221","4221","Much Interfering","3","","","","","","","","","","",""
+"html-keyboard-response","21","2.1.0","125502","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:49.400Z","0","ok","null","","null","","iti","likert","6","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","22","2.1.0","133674","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:57.572Z","0","ok","8169","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>&nbsp;</p>
+      </div>
+      <div class=""likert-item"">How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?</div>","2","","likert","","6","6","How NOTICEABLE to others do you think your sleep problem is in terms of impairing the quality of your life?","mouse","126295","131307","8169","3169","Somewhat Noticeable","2","","","","","","","","","","",""
+"html-keyboard-response","23","2.1.0","135687","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:15:59.585Z","0","ok","null","","null","","iti","likert","7","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","24","2.1.0","142986","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:06.884Z","0","ok","7297","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>&nbsp;</p>
+      </div>
+      <div class=""likert-item"">How WORRIED/distressed are you about your current sleep problem?</div>","2","","likert","","7","7","How WORRIED/distressed are you about your current sleep problem?","mouse","136479","141484","7297","2297","Somewhat","2","","","","","","","","","","",""
+"html-keyboard-response","25","2.1.0","144994","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:08.892Z","0","ok","null","","null","","iti","likert","8","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","26","2.1.0","158519","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:22.418Z","0","ok","13522","
+      <div class=""likert-instruction"">
+        <p>Please press the number corresponding most accurately to your sleep patterns in the LAST MONTH.</p>
+        <p>&nbsp;</p>
+      </div>
+      <div class=""likert-item"">I participated in the Olympic Games of 1974.</div>","0","","likert","","8","attn_check","I participated in the Olympic Games of 1974.","mouse","145787","150792","13522","8522","None","0","","","","","","","","","","",""
+"html-button-response","27","2.1.0","169728","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:33.626Z","0","ok","11205","
+    <div class=""screen-text"">
+      <h1>End of the first part</h1>
+      <p>Great &mdash; you have finished the first part of the study.</p>
+        <p>Please take a moment to rest before you continue.</p>
+      <p class=""center muted"">Click ""Continue"" for the next part.</p>
+    </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","28","2.1.0","174662","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:38.560Z","0","ok","4932","
+      <div class=""screen-text reveal"">
+        <h1>Second part</h1>
+        <p><strong>Part 2 out of 2</strong></p>
+   <p>Now we have a second part of the study. Each time, we will show you two of the
+   difficulties that can affect people's sleep. Please select, with the cursor, the one
+   that has been bothering you more during the last month by clicking on it.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","29","2.1.0","182753","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:46.651Z","0","ok","8088","
+      <div class=""screen-text reveal"">
+        <h1>Second part</h1>
+        <p><strong>Part 2 out of 2</strong></p>
+   <p>Now we have a second part of the study. Each time, we will show you two of the
+   difficulties that can affect people's sleep. Please select, with the cursor, the one
+   that has been bothering you more during the last month by clicking on it.</p>
+        <p class=""star-bullet"">Please concentrate and try your best to select the one that has
+   been bothering you more, even if the difference is only minor. If the two difficulties
+   feel extremely equal &mdash; beyond any ability to choose one &mdash; you can select
+   the <strong>None</strong> option to skip, but please try not to.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","30","2.1.0","189874","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:53.772Z","0","ok","7118","
+      <div class=""screen-text reveal"">
+        <h1>Second part</h1>
+        <p><strong>Part 2 out of 2</strong></p>
+   <p>Now we have a second part of the study. Each time, we will show you two of the
+   difficulties that can affect people's sleep. Please select, with the cursor, the one
+   that has been bothering you more during the last month by clicking on it.</p>
+        <p class=""star-bullet"">Please concentrate and try your best to select the one that has
+   been bothering you more, even if the difference is only minor. If the two difficulties
+   feel extremely equal &mdash; beyond any ability to choose one &mdash; you can select
+   the <strong>None</strong> option to skip, but please try not to.</p>
+        <p class=""star-bullet"">The options become clickable after a short pause, to allow you
+   to complete your thinking process. You'll also notice that some pairs repeat &mdash;
+   that's expected, and it's okay to respond differently each time if that feels most
+   accurate. The important thing is to focus on choosing whichever option feels most
+   appropriate to you in the moment.</p>
+      </div>","0","","","","","","","","","","","","","","","","","","","","","","","",""
+"html-keyboard-response","31","2.1.0","191887","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:16:55.785Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","1","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","32","2.1.0","197666","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:01.564Z","0","ok","5775","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","1","","","mouse","192680","195689","5775","2775","","","1","Difficulty falling asleep","3","Problem waking up too early in the morning","1","192680","right","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","33","2.1.0","199673","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:03.572Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","2","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","34","2.1.0","210273","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:14.172Z","0","ok","10597","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","0","","pairwise","","2","","","mouse","200466","203482","10597","7597","","","3","Problem waking up too early in the morning","1","Difficulty falling asleep","2","200466","left","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","35","2.1.0","212286","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:16.184Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","3","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","36","2.1.0","221616","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:25.514Z","0","ok","9328","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","3","","","mouse","213078","216091","9328","6328","","","2","Difficulty staying asleep","3","Problem waking up too early in the morning","3","213078","right","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","37","2.1.0","223628","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:27.526Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","4","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","38","2.1.0","231604","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:35.502Z","0","ok","7973","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","4","","","mouse","224420","227431","7973","4973","","","2","Difficulty staying asleep","3","Problem waking up too early in the morning","2","224420","right","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","39","2.1.0","233608","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:37.506Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","5","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","40","2.1.0","242459","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:46.357Z","0","ok","8847","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","5","","","mouse","234401","237414","8847","5847","","","2","Difficulty staying asleep","3","Problem waking up too early in the morning","1","234401","right","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","41","2.1.0","244465","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:48.363Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","6","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","42","2.1.0","252844","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:56.742Z","0","ok","8375","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","6","","","mouse","245258","248273","8375","5375","","","1","Difficulty falling asleep","2","Difficulty staying asleep","3","245258","right","2","Difficulty staying asleep","false",""
+"html-keyboard-response","43","2.1.0","254858","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:17:58.756Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","7","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","44","2.1.0","265745","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:09.643Z","0","ok","10884","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","1","","pairwise","","7","","","mouse","255650","258659","10884","7884","","","1","Difficulty falling asleep","2","Difficulty staying asleep","2","255650","right","2","Difficulty staying asleep","false",""
+"html-keyboard-response","45","2.1.0","267748","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:11.647Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","8","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","46","2.1.0","279207","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:23.105Z","0","ok","11456","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","0","","pairwise","","8","","","mouse","268541","271546","11456","8456","","","3","Problem waking up too early in the morning","1","Difficulty falling asleep","3","268541","left","3","Problem waking up too early in the morning","false",""
+"html-keyboard-response","47","2.1.0","281219","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:25.117Z","0","ok","null","<div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","null","","iti","pairwise","9","","","","","","","","","","","","","","","","","","","",""
+"html-button-response","48","2.1.0","289346","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:33.244Z","0","ok","8124","
+      <div class=""pairwise-prompt"">Which of these two sleep difficulties has been bothering you more during the last month?</div>","0","","pairwise","","9","","","mouse","282011","285015","8124","5124","","","2","Difficulty staying asleep","1","Difficulty falling asleep","1","282011","left","2","Difficulty staying asleep","false",""
+"survey-text","49","2.1.0","306132","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:50.030Z","0","ok","16765","","{""feedback"":""it was all straitforward""}","","feedback","","","","","","","","","","","","","","","","","","","","","","it was all straitforward"
+"html-keyboard-response","50","2.1.0","310141","jc7bmnd5","k0zkvneh","62682277645054f5802459b8","","","1536","864","2026-08-09T14:18:54.039Z","0","ok","null","
+    <div class=""screen-text"">
+      <h1>Thank you!</h1>
+      <p class=""center"">Thank you very much for your time and for taking part.</p>
+      <p class=""center muted"">Your responses are being saved&hellip;</p>
+    </div>","null","","","","","","","","","","","","","","","","","","","","","","","",""

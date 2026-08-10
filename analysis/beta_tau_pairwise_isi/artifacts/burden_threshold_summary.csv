@@ -1,0 +1,11 @@
+participant_id,thr,thr_lo,thr_hi,n_above,n_above_lo,n_above_hi,n_at_median,n_skip,n_trials,never_skipped,verdict
+21spnup1,-0.8387129517786838,-4.705899529853417,0.03190435082006004,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+cq766ytu,-0.4010991883203771,-2.4724003463295436,0.01870601755762038,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+fbb2ey03,-0.436183417087572,-2.4826176317591493,0.013830875526110934,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+fen3v8xc,-0.40506840969829744,-2.534843482523656,0.008938678439045507,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+hc7933hm,-4.3839329235543865,-26.339024080475156,-0.7818046797366734,3,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+jc7bmnd5,-0.39747957921895716,-2.55079234585033,0.015178277218680194,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+mdjfc2an,-0.3878703431273812,-2.548088310606441,0.02019936680849321,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+ntenp1hr,0.8468319536774478,-0.0767375705672993,2.341289047984977,1,0,2,1,6,9,FALSE,selective - only the most burdensome symptoms clear the bar
+thu3357s,-0.4038020086205778,-2.4791893037437487,0.007916667039618037,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
+uo5f2a6q,-0.42794579744649824,-2.7168022675835637,0.007352824771616093,2,2,3,2,0,9,TRUE,"never declined a pair - bar sits below every symptom, lower bound only"
