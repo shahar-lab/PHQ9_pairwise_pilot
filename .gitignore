@@ -1,1 +1,5 @@
 .claude/settings.local.json
+
+# Model fit objects and other saved R artifacts stay local:
+# some exceed GitHub's 100 MB file size limit.
+*.rds
